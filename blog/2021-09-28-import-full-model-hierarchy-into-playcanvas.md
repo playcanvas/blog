@@ -8,7 +8,7 @@ tags:
 
 The PlayCanvas team are very excited to fully release the [Import Hierarchy pipeline feature](https://developer.playcanvas.com/user-manual/assets/import-pipeline/import-hierarchy/) in the PlayCanvas Editor!
 
-[![Edit Hierarchy](/img/edit-hierarchy.gif)](/img/edit-hierarchy.gif)
+<video playsInline autoPlay muted loop controls src='/img/edit-hierarchy.mp4' width={946} height={480} aria-label="Edit Hierarchy" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 
@@ -25,10 +25,10 @@ With the model hierarchy being editable in the Editor, this opens a number of us
 - Use the Render assets elsewhere in the scene for decoration or customization.
 - Add components and/or scripts to individual nodes such as attaching particle effects to animated parts.
 
-[![Place Item in Hand](/img/editor-template-asset-item-in-hand.gif)](/img/editor-template-asset-item-in-hand.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-template-asset-item-in-hand.mp4' width={840} height={544} aria-label="Place Item in Hand" style={{maxWidth: '100%', height: 'auto'}} />
 _Place an item in the hand of a character_
 
-[![Copy Parts of Hierarchy](/img/editor-template-asset-copy-mesh.gif)](/img/editor-template-asset-copy-mesh.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-template-asset-copy-mesh.mp4' width={840} height={544} aria-label="Copy Parts of Hierarchy" style={{maxWidth: '100%', height: 'auto'}} />
 _Copy a sub-part of a imported asset_
 
 However, please note that while the Model Component is compatible with both the Animation and Anim (State Graph) Component, the Render Component/Import Hierarchy feature is only compatible with the Anim (State Graph) Component.

@@ -33,7 +33,7 @@ One really cool benefit of selecting assets from within the Editor is that the c
 
 Sometimes, an asset thumbnail just isn't sufficient to tell if a particular asset is what you want.
 
-[![Asset Store Viewer](/img/asset-store-viewer.gif)](/img/asset-store-viewer.gif)
+<video playsInline autoPlay muted loop controls src='/img/asset-store-viewer.mp4' width={1920} height={1080} aria-label="Asset Store Viewer" style={{maxWidth: '100%', height: 'auto'}} />
 
 Our new Store allows you to select a Store Item and preview it in an appropriate viewer (glTF Viewer for 3D models, Texture Viewer for textures and cubemaps).
 
@@ -41,7 +41,7 @@ Our new Store allows you to select a Store Item and preview it in an appropriate
 
 As the number of store items continues to grow, it's going to be incredibly important for you to be able to narrow down your assets searches. As a result, the new Store comes with powerful searching, sorting and filtering capabilities.
 
-[![Asset Store Search](/img/asset-store-search.gif)](/img/asset-store-search.gif)
+<video playsInline autoPlay muted loop controls src='/img/asset-store-search.mp4' width={1920} height={1080} aria-label="Asset Store Search" style={{maxWidth: '100%', height: 'auto'}} />
 
 You can filter by asset type, search asset names and descriptions and then order search results on a host of criteria.
 
@@ -49,7 +49,7 @@ You can filter by asset type, search asset names and descriptions and then order
 
 Recently, the Asset Store content was, let's just say, beginning to show its age. We are now in a world of HDR skyboxes, PBR materials and high polygon meshes. So it made sense to erase old store items and refresh the Store with better, more modern content. We have selected a broad variety of Creative Commons assets from fantastic content sources such as [kenney.nl](https://kenney.nl/), [HDRi Haven](https://hdri-haven.com/), [Sketchfab](https://sketchfab.com/) and Khronos' [glTF Sample Models](https://github.com/KhronosGroup/glTF-Sample-Models).
 
-[![Asset Store Content](/img/asset-store-content.gif)](/img/asset-store-content.gif)
+<video playsInline autoPlay muted loop controls src='/img/asset-store-content.mp4' width={1920} height={1080} aria-label="Asset Store Content" style={{maxWidth: '100%', height: 'auto'}} />
 
 If you would have any suggestions for content you would like to be added to the Store, please do let us know!
 

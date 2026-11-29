@@ -109,7 +109,7 @@ Next up was handling how the controllers should look in VR. The starter kit uses
 
 In my case, I wanted to use skinned hands or the representations of the VR controllers instead. [Max](https://twitter.com/mrmaxm?lang=en) (who built the PlayCanvas WebXR integration) created a project that does just that: [WebXR Controller/Hand Models](https://developer.playcanvas.com/tutorials/webxr-controllerhand-models/). And it was just a matter of merging the code and assets together.
 
-[![WebXR Hand Tracking](/img/vr-controllers-switch.gif)](/img/vr-controllers-switch.gif)
+<video playsInline autoPlay muted loop controls src='/img/vr-controllers-switch.mp4' width={320} height={320} aria-label="WebXR Hand Tracking" style={{maxWidth: '100%', height: 'auto'}} />
 
 #### Projected skybox
 
@@ -118,8 +118,8 @@ The skybox was obtained from [Poly Haven](https://polyhaven.com/a/orlando_stadiu
 It's a nice and easy effect that can be applied in similar scenes without having to build a model or geometry. See the scene without the effect applied (left) and with it (right):
 
 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
-    <img src="/img/normal-skybox.gif" style={{ width: '48%', marginRight: '2%' }} alt="Infinite Skybox" />
-    <img src="/img/projected-skybox.gif" style={{ width: '48%' }} alt="Ground Projected Skybox" />
+    <video playsInline autoPlay muted loop controls src='/img/normal-skybox.mp4' width={600} height={338} aria-label="Infinite Skybox" style={{width: '48%', marginRight: '2%', height: 'auto', marginBottom: 0}} />
+    <video playsInline autoPlay muted loop controls src='/img/projected-skybox.mp4' width={600} height={338} aria-label="Ground Projected Skybox" style={{width: '48%', height: 'auto', marginBottom: 0}} />
 </div>
 
 The shader code is applied by overriding the global engine chunk in [projected-skybox-patch.js](https://playcanvas.com/editor/code/988340?tabs=104640973) on application startup.
@@ -130,7 +130,7 @@ In VR, there's no concept of 'screen space' for user interfaces so the playback/
 
 It was decided the controls should be placed near the holo-video and would always face the user as, generally, that is where their focus would be.
 
-[![VR UI](/img/vr-player-controls-2.gif)](/img/vr-player-controls-2.gif)
+<video playsInline autoPlay muted loop controls src='/img/vr-player-controls-2.mp4' width={360} height={360} aria-label="VR UI" style={{maxWidth: '100%', height: 'auto'}} />
 
 This was done by simply having UI buttons in world space as offset child Entities of a 'pivot' Entity. The pivot Entity is positioned at the feet of the holo-video and can be rotated to face the VR camera.
 

@@ -7,7 +7,7 @@ tags:
   - ads
 ---
 
-![Facebook Playable Ad](/img/facebook-playable-ad.gif)
+<video playsInline autoPlay muted loop controls src='/img/facebook-playable-ad.mp4' width={950} height={480} aria-label="Facebook Playable Ad" style={{maxWidth: '100%', height: 'auto'}} />
 
 PlayCanvas are very excited to announce official support for Facebook Playable Ads! 🚀
 
@@ -40,8 +40,8 @@ Combine that with the [fully featured PlayCanvas game engine](https://playcanvas
 And you have a very powerful combination to create fantastic and engaging experiences to reach your audience.
 
 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
-    <img src="/img/editor-bmw.gif" style={{ width: '49%' }} alt="BMW in Editor" />
-    <img src="/img/editor-robostorm.gif" style={{ width: '49%' }} alt="Robostorm in Editor" />
+    <video playsInline autoPlay muted loop controls src='/img/editor-bmw.mp4' width={928} height={480} aria-label="BMW in Editor" style={{width: '49%', height: 'auto', marginBottom: 0}} />
+    <video playsInline autoPlay muted loop controls src='/img/editor-robostorm.mp4' width={928} height={480} aria-label="Robostorm in Editor" style={{width: '49%', height: 'auto', marginBottom: 0}} />
 </div>
 
 ### Sounds great! How do I get started?
@@ -50,7 +50,7 @@ We’ve published the [official exporter tool on GitHub](https://github.com/play
 
 Once configured, creating the file(s) for upload to Facebook is **just a single command**, shown in real time below.
 
-[![Playable Ad Workflow](/img/playable-ad-workflow.gif)](/img/playable-ad-workflow.gif)
+<video playsInline autoPlay muted loop controls src='/img/playable-ad-workflow.mp4' width={1296} height={720} aria-label="Playable Ad Workflow" style={{maxWidth: '100%', height: 'auto'}} />
 
 That is how quick and easy it is! 💪 And it supports both the single 2MB HTML and 5MB zip bundle formats used by Facebook. 🙌
 

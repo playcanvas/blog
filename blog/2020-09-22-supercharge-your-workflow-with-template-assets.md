@@ -24,7 +24,7 @@ This is a huge workflow boost as managing and changing objects in a scene is now
 
 Now we are able to change and update many scene entities via a **single** asset which is a welcome change from the tedious manual updating of multiple entities across multiple scenes.
 
-![](/img/Kapture-2020-09-16-at-18.32.13.gif)Change all instances of Templates in one click! 🚀
+<video playsInline autoPlay muted loop controls src='/img/Kapture-2020-09-16-at-18.32.13.mp4' width={900} height={502} style={{maxWidth: '100%', height: 'auto'}} />Change all instances of Templates in one click! 🚀
 
 Other features of the Template system also include:
 

@@ -59,7 +59,7 @@ Experience realistic photographic skies with our new projective sky dome! While 
 
 #### Debug and Inspect with Render Mode
 
-[![glTF Viewer Render Mode](/img/gltf-viewer-render-mode.gif)](/img/gltf-viewer-render-mode.gif)
+<video playsInline autoPlay muted loop controls src='/img/gltf-viewer-render-mode.mp4' width={1960} height={1080} aria-label="glTF Viewer Render Mode" style={{maxWidth: '100%', height: 'auto'}} />
 
 Ensuring that developers can seamlessly troubleshoot and inspect glTF files, the new render mode allows you to select and display individual inputs/outputs of the render pipeline, including albedo, emissive, normals, gloss, AO, and more. This new level of insight is invaluable for debugging, making it even easier to work with your glTF data.
 

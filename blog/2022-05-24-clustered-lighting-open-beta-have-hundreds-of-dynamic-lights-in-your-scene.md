@@ -8,7 +8,7 @@ tags:
 
 Our team has been working on a new lighting system for a while now, and it has reached the stage where we're excited to share it with the community!
 
-[![Pirron Pool](/img/pirron-pool.gif)](/img/pirron-pool.gif)  
+<video playsInline autoPlay muted loop controls src='/img/pirron-pool.mp4' width={570} height={320} aria-label="Pirron Pool" style={{maxWidth: '100%', height: 'auto'}} />  
 [Pool Demo](https://pirron.one/pool/) from Solar Games using Clustered Lighting
 
 <!-- truncate -->

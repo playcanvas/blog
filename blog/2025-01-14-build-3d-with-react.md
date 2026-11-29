@@ -92,7 +92,7 @@ If you find a bug, have a suggestion, or want to contribute, feel free to [open 
 
 The library is already being used in production! [Snap AI](https://ai.snapchat.com/) from Snap Inc — an app for generating 3D assets from text — is built on PlayCanvas React:
 
-![Snap AI](/img/ai-snapchat.gif)
+<video playsInline autoPlay muted loop controls src='/img/ai-snapchat.mp4' width={788} height={480} aria-label="Snap AI" style={{maxWidth: '100%', height: 'auto'}} />
 
 To get started you can follow the [installation and getting started guide](https://playcanvas-react.vercel.app/docs/installation), then check out the **[repo](https://github.com/playcanvas/react)** and explore some of the **[examples](https://playcanvas-react.vercel.app/examples)** in the live playground.
 

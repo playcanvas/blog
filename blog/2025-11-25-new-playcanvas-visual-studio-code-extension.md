@@ -10,7 +10,7 @@ tags:
 
 Today we are unveiling our new [PlayCanvas VSCode Extension](https://github.com/playcanvas/vscode-extension)!
 
-![VSCode Extension](/img/vscode-demo.webp)
+<video playsInline autoPlay muted loop controls src='/img/vscode-demo.mp4' width={1920} height={1080} aria-label="VSCode Extension" style={{maxWidth: '100%', height: 'auto'}} />
 
 The PlayCanvas VS Code Extension is a realtime editing environment for text-based assets from the [PlayCanvas Editor](https://github.com/playcanvas/editor) platform.
 

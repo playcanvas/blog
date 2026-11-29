@@ -19,7 +19,7 @@ We could do the same experiments as before with the textured cube, but let's try
 
 Unfortunately, I can't embed Tappy Chicken because Epic have restricted it to desktop browsers. So [here's a link](https://www.unrealengine.com/html5/) to it, along with an animated GIF:
 
-[![tappychicken](/img/tappychicken.gif)](/img/tappychicken.gif)
+<video playsInline autoPlay muted loop controls src='/img/tappychicken.mp4' width={376} height={500} aria-label="tappychicken" style={{maxWidth: '100%', height: 'auto'}} />
 
 So before we begin, there's an important point to make. _They are not the same game and they do exhibit certain differences_. Tappy Chicken uses different textures, has parallax, uses particles and so on. But in essence, they are remarkably similar and worthy of a comparison, despite not being pixel perfect clones of each other. It's up to you, dear reader, to decide if the differences in the games account for the results of the analysis presented below.
 

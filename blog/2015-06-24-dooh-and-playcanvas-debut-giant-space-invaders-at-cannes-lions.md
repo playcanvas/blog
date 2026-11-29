@@ -17,7 +17,7 @@ Dominating the sea-front is the Grand Cannes, a vast 18 meter wide LED screen th
 
 > "At DOOH, we're constantly devising new and refreshing ways to engage consumers as they go about their lives." said Andrew Newman, CEO of DOOH. "Gaming has a key role in that. So at Cannes Lions, we're enabling passers by to play the world's largest game of Space Invaders. And since everybody has a smartphone, everybody can play. Just visit a web link to load up the DOOHpad, our virtual controller. To build DOOH Invaders, we needed a partner who understands the intersection of gaming and advertising. The natural choice was PlayCanvas and they've built something truly special."
 
-[![DOOH Invaders](/img/dooh-invaders.gif)](/img/dooh-invaders.gif)  
+<video playsInline autoPlay muted loop controls src='/img/dooh-invaders.mp4' width={600} height={172} aria-label="DOOH Invaders" style={{maxWidth: '100%', height: 'auto'}} />  
 _DOOH Invaders: Running on the 20m wide Grand Cannes_
 
 [![DOOH Pad](/img/dooh-pad.png)](/img/dooh-pad.png)  

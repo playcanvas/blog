@@ -70,7 +70,7 @@ Each cubemap had 6 mip levels with 6 faces for each level. And with 5 different 
 
 These days, the Editor makes is super easy to import 6 HDR cubemap faces, build a cubemap and then prefilter it.
 
-[![Prefilter Cubemap](/img/editor-prefilter-cubemap.gif)](/img/editor-prefilter-cubemap.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-prefilter-cubemap.mp4' width={1904} height={1154} aria-label="Prefilter Cubemap" style={{maxWidth: '100%', height: 'auto'}} />
 
 So instead of loading 180 PNGs, the demo now loads just 5 DDS files. Much faster. 🚀
 

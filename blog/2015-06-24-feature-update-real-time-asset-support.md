@@ -12,7 +12,7 @@ Big changes to some of the underlying architecture of PlayCanvas this week. The
 
 This means you can update your materials, cubemaps and textures and share those changes in real-time with your team mates around the world.
 
-[![PBR Assets](/img/pbr-gif.gif)](/img/pbr-gif.gif)
+<video playsInline autoPlay muted loop controls src='/img/pbr-gif.mp4' width={524} height={292} aria-label="PBR Assets" style={{maxWidth: '100%', height: 'auto'}} />
 
 This isn't just about collaborating with remote friends though. Our unique ability to synchronize your scene across the internet means that you can edit you scene on your desktop and watch in wonder as it live updates on a mobile device. Perfect for testing on all platforms.
 

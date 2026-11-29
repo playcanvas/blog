@@ -10,7 +10,7 @@ tags:
 
 We’re excited to be able to release a new system for creating fantastic and high fidelity animations in PlayCanvas!
 
-[![Anim State Graph](/img/animation-and-graph-2.gif)](/img/animation-and-graph-2.gif)
+<video playsInline autoPlay muted loop controls src='/img/animation-and-graph-2.mp4' width={1200} height={502} aria-label="Anim State Graph" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 
@@ -26,7 +26,7 @@ Having recently beta tested this feature with a number of developers, we’ve al
 
 A clip of an early build of this game can be seen below, showcasing the blending of multiple animation clips. When combined together in a state graph they create realistic and fluid movement for the main character.
 
-![](/img/cem-prototype.gif)
+<video playsInline autoPlay muted loop controls src='/img/cem-prototype.mp4' width={542} height={300} style={{maxWidth: '100%', height: 'auto'}} />
 
 This animation system was entirely developed in the PlayCanvas editor using the anim state graph user interface. The state graph for the main character can be seen below:
 
@@ -40,7 +40,7 @@ We can’t wait to see what other developers can create with this system!
 
 **Multiple characters** - Because anim state graphs are stored as assets, a single graph can be used to drive the animation of as many entities as you want by assigning your graph asset to multiple entity anim components.
 
-![](/img/anim-state-graph-shared.gif)  
+<video playsInline autoPlay muted loop controls src='/img/anim-state-graph-shared.mp4' width={438} height={350} style={{maxWidth: '100%', height: 'auto'}} />  
 _Multiple characters utilizing the same anim state graph_
 
 While these two characters use different animations for their various actions, they share the same behavior. With the anim state graph you can update this behavior in one place while still using it with as many characters as you like.
@@ -71,7 +71,7 @@ Layer Masking - You’ll be able mask your character animations on a particular 
 
 Blend Trees - Directly control the blend between multiple animations in real time.
 
-![](/img/anim-blend-trees.gif)  
+<video playsInline autoPlay muted loop controls src='/img/anim-blend-trees.mp4' width={720} height={720} style={{maxWidth: '100%', height: 'auto'}} />  
 _Blending three animations using a 2D cartesian blend tree_
 
 Animation Clips - Currently the anim state graph supports animation assets that have been imported into PlayCanvas. Clips will allow you to create extra animation assets within the PlayCanvas editor yourself! These will be great for quickly adding smaller animated flourishes to your game objects.

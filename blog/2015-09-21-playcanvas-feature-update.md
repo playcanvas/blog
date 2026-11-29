@@ -16,7 +16,7 @@ Have you ever been bothered by changes to your materials affecting all Entities 
 
 Simply drag a material onto your model to create new Entity material. Or manage it from the model component interface.
 
-[![Shader Live Update](/img/shader_update.gif)](/img/shader_update.gif)
+<video playsInline autoPlay muted loop controls src='/img/shader_update.mp4' width={496} height={224} aria-label="Shader Live Update" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Shader Assets
 

@@ -23,11 +23,11 @@ All power ups have been lovingly remodeled.
 
 We've added a very sexy shield effect. See it crackle with energy as it kicks in. All done in a special custom GLSL shader.
 
-![TANX Shield](/img/tanx-shield.gif)
+<video playsInline autoPlay muted loop controls src='/img/tanx-shield.mp4' width={470} height={256} aria-label="TANX Shield" style={{maxWidth: '100%', height: 'auto'}} />
 
 To turn up the mayhem, we've added camera shake and punchy explosions, built with PlayCanvas' particle system component.
 
-![TANX Explosions](/img/tanx-boom.gif)
+<video playsInline autoPlay muted loop controls src='/img/tanx-boom.mp4' width={490} height={256} aria-label="TANX Explosions" style={{maxWidth: '100%', height: 'auto'}} />
 
 The game even has a new URL. Play now at:
 

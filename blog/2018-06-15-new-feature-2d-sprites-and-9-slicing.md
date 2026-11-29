@@ -10,7 +10,7 @@ PlayCanvas is one of the most popular ways to build 3D interactive web content t
 
 Today we're excited to launch the first part of our 2D graphics support. Great for building classic 2D games.
 
-![Sprite Game](/img/sprite-game.gif)
+<video playsInline autoPlay muted loop controls src='/img/sprite-game.mp4' width={480} height={240} aria-label="Sprite Game" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 
@@ -42,7 +42,7 @@ The Sprite Editor is a new tool inside the PlayCanvas Editor to create and edit 
 
 ### 9-Slicing
 
-![Resize Button](/img/button-resize.gif)
+<video playsInline autoPlay muted loop controls src='/img/button-resize.mp4' width={480} height={240} aria-label="Resize Button" style={{maxWidth: '100%', height: 'auto'}} />
 
 9-Slicing is a very useful technique for creating scalable user interface elements from 2D textures. Using the Sprite Editor to define a border on an image, you can now use Sprites in your Element components to build your UIs. Watch this space for more User Interface features coming soon.
 

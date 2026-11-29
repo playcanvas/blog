@@ -53,7 +53,7 @@ Let’s take a look at three of them.
 
 The volume, transmission, and ior glTF extensions can simulate how light is refracted through transparent materials. This leverages PlayCanvas’ grab pass functionality to ‘grab’ and sample the back-buffer.
 
-[![Dragon with IOR, Transmission and Volume](/img/gltf-ior-transmission-volume.gif)](/img/gltf-ior-transmission-volume.gif)
+<video playsInline autoPlay muted loop controls src='/img/gltf-ior-transmission-volume.mp4' width={854} height={480} aria-label="Dragon with IOR, Transmission and Volume" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Realistic Rendering of Fabrics
 
@@ -81,7 +81,7 @@ Enabling this feature activates supersampling which is a type of antialiasing th
 
 You can see both in action below, deliberately reduced in resolution to show the effect:
 
-[![glTF Viewer High Quality Mode](/img/gltf-viewer-high-quality-rendering.gif)](/img/gltf-viewer-high-quality-rendering.gif)
+<video playsInline autoPlay muted loop controls src='/img/gltf-viewer-high-quality-rendering.mp4' width={1282} height={720} aria-label="glTF Viewer High Quality Mode" style={{maxWidth: '100%', height: 'auto'}} />
 
 Also new is sharper reflections for smooth reflective surfaces. The viewer will now use the full resolution skybox cubemap in the engine’s image-based lighting pipeline which looks crisp and far more realistic.
 
