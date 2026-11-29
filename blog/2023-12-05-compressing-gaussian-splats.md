@@ -8,6 +8,12 @@ tags:
   - supersplat
 ---
 
+:::info[Updated November 2026]
+
+This post describes our first compressed splat format, from 2023. For new projects we recommend [SOG](https://developer.playcanvas.com/user-manual/gaussian-splatting/formats/sog/), which is typically 15–20× smaller than PLY. Convert PLY files to SOG with [SplatTransform](https://developer.playcanvas.com/user-manual/splat-transform/), or export SOG from the [SuperSplat Editor](https://superspl.at/editor). The engine still loads compressed PLY files.
+
+:::
+
 ### Introduction
 
 [**3D Gaussian Splatting**](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/) is a new method for digitizing and rendering real world objects. With gaussian splatting, you can digitize a scene from a few photos using services like [Luma Labs](https://lumalabs.ai/) or [Polycam](https://poly.cam/). These services take the set of photos and generate a 3d Gaussian Splat scene in [PLY format](<https://en.wikipedia.org/wiki/PLY_(file_format)>).
@@ -33,11 +39,11 @@ The gaussian part of the name comes from the shape of splat itself: the splat op
 
 The PlayCanvas team has been adding support to the engine for loading and rendering Gaussian Splat PLY files:
 
-[![Engine Example](/img/gaussian-splat-example.gif)](https://playcanvas.github.io/#/loaders/splat-many)
+[![Engine Example](/img/gaussian-splat-example.gif)](https://playcanvas.com/examples#/gaussian-splatting/multi-splat)
 
-Since the resulting files are often messy and require cleaning, we released [SuperSplat](https://playcanvas.com/super-splat), a tool for cleaning and processing gaussian splat PLY files:
+Since the resulting files are often messy and require cleaning, we released [SuperSplat](https://superspl.at/editor), a tool for cleaning and processing gaussian splat PLY files:
 
-[![SuperSplat Example](/img/super-splat-example.gif)](https://playcanvas.com/super-splat?load=https://code.playcanvas.com/viewer/guitar-cleaned.ply)
+[![SuperSplat Example](/img/super-splat-example.gif)](https://superspl.at/editor?load=https://code.playcanvas.com/viewer/guitar-cleaned.ply)
 
 ### PLY Format
 
@@ -87,9 +93,9 @@ As a result, the compressed version of `guitar.ply` takes only **8.7 MB**.
 
 ### Do It Yourself
 
-The easiest way to generate a compressed PLY file yourself is using the [SuperSplat tool](https://playcanvas.com/super-splat). Load the PLY file into SuperSplat and export it again using the 'Compressed Ply File' option:
+The easiest way to generate a compressed PLY file yourself is using the [SuperSplat tool](https://superspl.at/editor). Load the PLY file into SuperSplat and export it again using the 'Compressed Ply File' option:
 
-[![SuperSplat Export](/img/super-splat-export.png)](https://playcanvas.com/super-splat)
+[![SuperSplat Export](/img/super-splat-export.png)](https://superspl.at/editor)
 
 If you are interested in the file format specifics, see [this code](https://github.com/playcanvas/engine/blob/a86bd8be0cfd4e39e9ba5e5466acb6875ab9906e/extras/splat/splat-data.js#L257) which demonstrates how to decompress the file data.
 
