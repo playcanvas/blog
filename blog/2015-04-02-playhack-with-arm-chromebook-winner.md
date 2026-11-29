@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-with-arm-chromebook-winner
 title: 'PLAYHACK with ARM: Chromebook Winner'
+tags:
+  - playhack
 ---
 
 Last month we worked with ARM to launch our first **Prize PLAYHACK**. They provided the great prize of a **Samsung Chromebook 2 13.3".**

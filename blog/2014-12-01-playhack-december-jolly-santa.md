@@ -2,6 +2,8 @@
 authors: christy
 slug: playhack-december-jolly-santa
 title: 'PLAYHACK December: Jolly Santa'
+tags:
+  - playhack
 ---
 
 ![PLAYHACK Logo](/img/playhack-logo-xmas.jpg)

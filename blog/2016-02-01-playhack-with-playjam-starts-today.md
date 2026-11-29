@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-with-playjam-starts-today
 title: PLAYHACK with PlayJam starts today
+tags:
+  - playhack
 ---
 
 **Rockets! Robots! UFOs!** PLAYHACK with PlayJam starts now.

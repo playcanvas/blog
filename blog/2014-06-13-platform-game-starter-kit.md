@@ -2,6 +2,9 @@
 authors: dave
 slug: platform-game-starter-kit
 title: Platform Game Starter Kit
+tags:
+  - templates
+  - game
 ---
 
 [![PlayBot](/img/playbot.png)](/img/playbot.png)  

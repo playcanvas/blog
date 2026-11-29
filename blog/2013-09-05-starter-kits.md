@@ -2,6 +2,8 @@
 authors: dave
 slug: starter-kits
 title: Starter Kits
+tags:
+  - templates
 ---
 
 Get hacking on a game instantly with our Platformer and FPS starter kits.

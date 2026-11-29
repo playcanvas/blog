@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-we-have-a-winner
 title: 'PLAYHACK: We have a winner!'
+tags:
+  - playhack
 ---
 
 PLAYHACK April ended last week and we've spent the weekend rolling balls and dodging platforms.

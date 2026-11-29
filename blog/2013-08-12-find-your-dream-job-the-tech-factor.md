@@ -2,6 +2,8 @@
 authors: will
 slug: find-your-dream-job-the-tech-factor
 title: Find Your Dream Job @ The Tech Factor
+tags:
+  - event
 ---
 
 Want to work for one of the hottest startups in London?

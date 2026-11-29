@@ -2,6 +2,8 @@
 authors: will
 slug: playcanvas-engine-hits-2-0-0
 title: "PlayCanvas Engine Hits 2.0.0"
+description: "PlayCanvas Engine 2.0.0 is a major milestone for the open-source JavaScript runtime. Find out what is new and what to do if your project breaks."
+image: /img/social/playcanvas-engine-hits-2-0-0.jpg
 tags:
   - engine
 ---
@@ -27,7 +29,7 @@ Back in 2018, the Engine was bumped to 1.0.0 because we adhere to [semantic vers
 
 With hindsight, the Engine should probably have reached 1.0.0 some years before. It had long been stable and was already being used heavily in production!
 
-### Why Bump to 2.0.0
+## Why Bump to 2.0.0
 
 Semantic versioning says that you perform a major version bump when you introduce breaking changes. To say we go out of our way to avoid introducing breaking changes in an understatement. But since 1.0.0, we had done 73 minor versions along with countless patch releases. Along the way, the Engine accumulated a considerable amount of "cruft".
 
@@ -42,7 +44,7 @@ It was getting to the point where parts of the codebase were restricting our abi
 * **AudioSourceComponent.** This component was the precursor to the Engine's [`SoundComponent`](https://api.playcanvas.com/engine/classes/SoundComponent.html). `AudioSourceComponent` has been deprecated for many years so it's time for it to go.
 * **...and several other public API symbols.** What we are left with is a cleaner, tighter codebase that can power us into the future!
 
-### What if my Project Breaks
+## What if my Project Breaks
 
 Never fear! Today's release is more relevant to 'Engine-only' users who pull the engine from [NPM](https://www.npmjs.com/package/playcanvas). At a time of their choosing, these developers can upgrade to 2.0.0 and give it a try. The vast majority of projects will update without modification.
 
@@ -50,7 +52,7 @@ Editor users will gain access to Engine 2.0.0 in the coming weeks. At that point
 
 In the meantime, we ask NPM users to try Engine 2.0.0 and give us your feedback as soon as you can. We hope you like it! Head over to the [Forum](https://forum.playcanvas.com/), [Discord](https://discord.gg/RSaMRzg) or [GitHub](https://github.com/playcanvas/engine) to have your say. :ear:
 
-### What's New
+## What's New
 
 The 2.0.0 release isn't just about breaking changes! We have some exciting features to announce by way of some brand new Engine examples:
 
@@ -64,7 +66,7 @@ Check 'em out:
 * [Hardware Instancing](https://playcanvas.vercel.app/#/graphics/instancing-custom)
 * [glTF Hardware Instancing Extension](https://playcanvas.vercel.app/#/graphics/instancing-glb)
 
-### Thanking the Open Source Community
+## Thanking the Open Source Community
 
 We _could not_ have reached this point without the amazing open source community:
 

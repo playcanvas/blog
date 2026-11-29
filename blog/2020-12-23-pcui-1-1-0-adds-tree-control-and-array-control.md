@@ -37,4 +37,4 @@ To get started making awesome web tools with PCUI, here are some useful links:
 
 - [GitHub repo](https://github.com/playcanvas/pcui)
 - [PCUI on NPM](https://www.npmjs.com/package/@playcanvas/pcui)
-- [Documentation](https://playcanvas.github.io/pcui/)
+- [Documentation](https://developer.playcanvas.com/user-manual/pcui/)

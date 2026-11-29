@@ -2,6 +2,8 @@
 authors: will
 slug: new-in-supersplat-walk-mode-streamed-lod-and-easy-upload
 title: "New in SuperSplat: Walk Mode, Streamed LOD and Easy Upload"
+description: "SuperSplat adds Walk Mode for exploring splats on foot, streamed level of detail for huge scenes and an easier way to upload your splats."
+image: /img/social/new-in-supersplat-walk-mode-streamed-lod-and-easy-upload.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -11,7 +13,7 @@ Last month we launched **[SuperSplat Studio](/build-gaussian-splat-experiences-w
 
 <!-- truncate -->
 
-### 🚶 Walk Mode
+## 🚶 Walk Mode
 
 You can now explore splats from a first-person perspective with the all-new **Walk Mode**. Step inside your scenes and experience them the way they were meant to be seen.
 
@@ -33,7 +35,7 @@ Walk Mode is powered by a new **voxel-based collision** system. When collision d
 
 [SplatTransform](https://github.com/playcanvas/splat-transform) has been updated to generate this new voxel collision format. Collision generation is currently in **developer preview** — we're working closely with a select group of splat creators to dial it in. Expect to see more and more walkable splats appear in the coming days and we'll open the feature up to everyone once it's stable.
 
-### 📡 Streamed Level of Detail
+## 📡 Streamed Level of Detail
 
 Ever since we enabled splat publishing on SuperSplat, we've noticed a trend: your splats are getting *bigger*. While a typical desktop machine handles around 4 million Gaussians at high frame rates, we're now regularly seeing scenes published with over 10 million. That's a lot of Gaussians.
 
@@ -41,7 +43,7 @@ To make sure any device can render even the most ambitious scenes, we've introdu
 
 LCC scenes captured on [XGRIDS](https://xgrids.com/) devices already ship with high-quality LODs built in. For everyone else, [SplatTransform](https://github.com/playcanvas/splat-transform) can generate streamed SOG from user-created PLYs representing different detail levels.
 
-### 📤 Easy Upload
+## 📤 Easy Upload
 
 Until now, the only way to publish a splat on SuperSplat was through the Editor. Today, we're introducing a brand new **Easy Upload** flow — just hit the **Upload Splat** button on the [SuperSplat](https://superspl.at) homepage, drag and drop a PLY, SOG, Streamed SOG or LCC file and go live in seconds.
 
@@ -53,7 +55,7 @@ We've also updated the existing **Editor publishing flow** to share the same new
 
 The new details dialog is just the beginning — expect more fields to appear soon covering license type, capture hardware and software and even geolocation. Stay tuned!
 
-### ⚡ PlayCanvas Engine 2.17.0
+## ⚡ PlayCanvas Engine 2.17.0
 
 All of the above is powered by the open source [PlayCanvas Engine](https://github.com/playcanvas/engine), and this week sees the release of **version 2.17.0**. This release is laser-focused on splat rendering performance:
 
@@ -63,7 +65,7 @@ All of the above is powered by the open source [PlayCanvas Engine](https://githu
 
 Check out the full [release notes on GitHub](https://github.com/playcanvas/engine/releases/tag/v2.17.0).
 
-### 💚 Free and Open Source
+## 💚 Free and Open Source
 
 SuperSplat, SplatTransform and the PlayCanvas Engine are all **free and open source** under the MIT license. We believe the best tools for 3D on the web should be accessible to everyone.
 
@@ -74,7 +76,7 @@ If you're building a splat-based application, we'd love for you to build it on P
 - [SuperSplat Viewer](https://github.com/playcanvas/supersplat-viewer)
 - [SplatTransform](https://github.com/playcanvas/splat-transform)
 
-### 👂 We Want to Hear from You
+## 👂 We Want to Hear from You
 
 What do you think of the new features? What would you like to see next? Come and join us on the [PlayCanvas Discord](https://discord.com/invite/T3pnhRTTAY) — it's where the world's best splat creators hang out and we'd love to have you there.
 

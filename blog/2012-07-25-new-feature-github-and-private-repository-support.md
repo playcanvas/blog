@@ -2,6 +2,10 @@
 authors: dave
 slug: new-feature-github-and-private-repository-support
 title: 'New Feature: GitHub and private repository support'
+tags:
+  - editor
+  - github
+  - version-control
 ---
 
 ![GitHub Octocat](https://github.com/github/media/raw/master/octocats/octocat.png)

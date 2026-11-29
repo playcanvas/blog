@@ -3,6 +3,8 @@ authors: christy
 published: false
 slug: playcanvas-referrals-just-a-little-thank-you
 title: 'PlayCanvas Referrals: Just a little Thank You'
+tags:
+  - news
 ---
 
 The **PlayCanvas Community** is growing all the time and we know that some of that growth is down to your hard work in **promoting** the engine.

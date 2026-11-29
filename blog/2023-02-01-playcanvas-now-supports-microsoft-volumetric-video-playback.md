@@ -113,7 +113,7 @@ In my case, I wanted to use skinned hands or the representations of the VR contr
 
 #### Projected skybox
 
-The skybox was obtained from [Poly Haven](https://polyhaven.com/a/orlando_stadium) and converted to a cube map with our [texture tool](https://developer.playcanvas.com/user-manual/assets/cubemaps/#converting-equirectangular-or-octahedral-hdris-to-cubemaps). [Donovan](https://twitter.com/slimbuck7) wrote a shader that projected the cubemap so there was a flat floor that the user could move around in.
+The skybox was obtained from [Poly Haven](https://polyhaven.com/a/orlando_stadium) and converted to a cube map with our [texture tool](https://developer.playcanvas.com/user-manual/editor/assets/inspectors/cubemap/#converting-equirectangular-or-octahedral-hdris-to-cubemaps). [Donovan](https://twitter.com/slimbuck7) wrote a shader that projected the cubemap so there was a flat floor that the user could move around in.
 
 It's a nice and easy effect that can be applied in similar scenes without having to build a model or geometry. See the scene without the effect applied (left) and with it (right):
 

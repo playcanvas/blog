@@ -2,6 +2,8 @@
 authors: will
 slug: build-webgpu-apps-today-with-playcanvas
 title: Build WebGPU Apps Today with PlayCanvas
+description: "WebGPU support has officially arrived in the PlayCanvas Editor. Find out why WebGPU matters and how to start building WebGPU apps today."
+image: /img/social/build-webgpu-apps-today-with-playcanvas.jpg
 tags:
   - webgpu
   - graphics

@@ -2,6 +2,8 @@
 authors: dave
 slug: playcanvas-feature-update-november-2015
 title: PlayCanvas Feature Update - November 2015
+tags:
+  - release-notes
 ---
 
 It's Friday, which means feature update time. Here's a list of the latest features we've released for you.
@@ -34,7 +36,7 @@ The Curve Editor now has zoom (use the mouse wheel), scroll (use the right mous
 
 ### New Developer Site
 
-We've given our [developer site](https://developer.playcanvas.com) some well needed love and attention. A new look, better API reference, better search and new tutorials. Plus it's now being translated into [Japanese](https://developer.playcanvas.com/ja/) and [Russian](https://developer.playcanvas.com/ru/).
+We've given our [developer site](https://developer.playcanvas.com) some well needed love and attention. A new look, better API reference, better search and new tutorials. Plus it's now being translated into [Japanese](https://developer.playcanvas.com/ja/) and Russian.
 
 ### Loads More
 

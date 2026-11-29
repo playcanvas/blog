@@ -2,6 +2,8 @@
 authors: will
 slug: new-in-supersplat-follow-creators-a-new-home-page-and-enhanced-xr-mode
 title: "New in SuperSplat: Follow Creators, a New Home Page and Enhanced XR Mode"
+description: "Follow splat creators on SuperSplat, get notifications, explore a redesigned home page and search, and grab scenes with both hands in XR."
+image: /img/social/new-in-supersplat-follow-creators-a-new-home-page-and-enhanced-xr-mode.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -19,7 +21,7 @@ Last month we shipped **[SuperSplat Editor 3.0](/new-in-supersplat-editor-3-0-re
 
 <!-- truncate -->
 
-### 👥 Follow Creators and Grow Your Audience
+## 👥 Follow Creators and Grow Your Audience
 
 Until now, keeping up with a creator on SuperSplat meant remembering their name or bookmarking their profile. That was cumbersome enough that hardly anyone did it.
 
@@ -33,7 +35,7 @@ And you don't have to start from a profile. Hover over anyone's name in the comm
 
 <video playsInline autoPlay muted loop controls src='/img/supersplat-follow-profile-card.mp4' style={{width: '100%', height: 'auto'}} />
 
-### 🔔 Notifications That Keep You in the Loop
+## 🔔 Notifications That Keep You in the Loop
 
 Publishing a splat is only half the fun. The other half is hearing what people think of it. Until now the only way to know someone had commented on yours was an email for every single event, which got noisy fast. Many of you switched them off, and then missed the conversation altogether.
 
@@ -45,7 +47,7 @@ The emails got an overhaul too. Comments now arrive together in one email instea
 
 This is just the start. Next on our list are notifications for new splats from the creators you follow, so you can hear about them without checking the feed. Only if you want to, of course.
 
-### 🧭 A New Home Page and Search
+## 🧭 A New Home Page and Search
 
 We've also reworked the home page to make discovering splats easier. Until now, every filter lived in the search bar at the top of the page. That worked once you knew it was there, but new visitors had a hard time figuring out how to find downloadable splats or simply see what was published this week.
 
@@ -57,7 +59,7 @@ Search has a home of its own too. The new **[search page](https://superspl.at/se
 
 ![The new SuperSplat search page showing the most viewed downloadable splats of all time](/img/supersplat-search.webp)
 
-### 🥽 Grab Your Splats in XR
+## 🥽 Grab Your Splats in XR
 
 Gaussian splats are at their best when you're standing inside them, so we've given the XR mode of the SuperSplat Viewer a serious upgrade. It's live now on every scene on SuperSplat, including the ones embedded on other sites.
 
@@ -87,14 +89,14 @@ To try it, open any scene in your headset's browser and tap the **VR** or **AR**
 SuperSplat renders with WebGPU by default, and XR on Quest currently needs WebGL. The first time you tap VR, the viewer will offer to reload with WebGL. Press OK, then tap VR again.
 :::
 
-### 🧰 And More
+## 🧰 And More
 
 - **Splat counts on every scene.** Each scene page now shows how many splats it contains, so you can tell at a glance how big a scene is and brag about it when you share. This [4 by 2 km scan of Jastrzębia Góra](https://superspl.at/scene/221ee167) by Andrii Shramko weighs in at 105.9 million splats.
 - **Animate your scenes in Studio.** [Studio](https://developer.playcanvas.com/user-manual/supersplat/studio/) now has a **timeline** (press `T`) that works much like the one in the SuperSplat Editor.
 - **Big uploads just work.** Uploads that take longer than 20 minutes no longer fail, `.spz` and XGRIDS LCC2 files can now be uploaded and scenes over 40 million splats automatically get LODs so they stream smoothly.
 - **Render camera animations from the command line.** SplatTransform's new `--camera-track` option renders an animation from your SuperSplat project to image frames, complete with depth of field and motion blur. The [rendering guide](https://developer.playcanvas.com/user-manual/splat-transform/image-rendering/) shows you how.
 
-### 💚 Free and Open Source
+## 💚 Free and Open Source
 
 SuperSplat, SplatTransform and the PlayCanvas Engine are all **free and open source** under the MIT license. We believe the best tools for 3D on the web should be accessible to everyone, and the best way to make them better is together. Report an issue, open a pull request or just star the repo to show your support. ⭐
 
@@ -105,7 +107,7 @@ SuperSplat, SplatTransform and the PlayCanvas Engine are all **free and open sou
 
 New to Gaussian splatting on PlayCanvas? Our [Gaussian Splatting documentation](https://developer.playcanvas.com/user-manual/gaussian-splatting/) is the best place to get started.
 
-### 👂 We Want to Hear from You
+## 👂 We Want to Hear from You
 
 Head to **[SuperSplat](https://superspl.at)**, follow a few creators and tell us who should be at the top of everyone's list. What should we build next? Come and find us on the [PlayCanvas Discord](https://discord.com/invite/T3pnhRTTAY) or [ping us on X](https://x.com/playcanvas). It's where the world's best splat creators hang out and we'd love to have you there.
 

@@ -2,6 +2,8 @@
 authors: mark
 slug: introducing-esm-scripts-in-playcanvas
 title: "Introducing ESM Scripts in PlayCanvas"
+description: "ESM Scripts are now supported in PlayCanvas and are the recommended way to write scripts, bringing modern JavaScript modules to your projects."
+image: /img/social/introducing-esm-scripts-in-playcanvas.jpg
 tags:
   - esm
   - modules

@@ -7,7 +7,6 @@ image: /img/mojo-ski-hero.jpg
 tags:
   - web-lenses
   - snapchat
-  - playcanvas
   - game
 ---
 

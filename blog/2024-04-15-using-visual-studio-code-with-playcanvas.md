@@ -2,6 +2,7 @@
 authors: will
 slug: using-visual-studio-code-with-playcanvas
 title: Using Visual Studio Code with PlayCanvas
+description: "Edit the scripts in your PlayCanvas Editor projects from Visual Studio Code with a new open-source VS Code extension for PlayCanvas."
 tags:
   - javascript
   - open-source
@@ -39,4 +40,4 @@ We want you to feel empowered to make these tools your own. Let's make them awes
 
 If this all sounds great to you, why not give it a try? Head over to the User Manual for instructions on how to get started:
 
-[READ THE DOCS](https://developer.playcanvas.com/user-manual/scripting/vscode-extension/)
+[READ THE DOCS](https://developer.playcanvas.com/user-manual/editor/scripting/vscode-extension/)

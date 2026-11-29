@@ -2,6 +2,8 @@
 authors: kris
 slug: new-in-playcanvas-editor-gravity-scale-inspector-and-splat-budget
 title: "New in PlayCanvas Editor: Gravity Scale, the Inspector and Splat Budget Mode"
+description: "PlayCanvas Editor 2.34 adds an Inspector launch option for debugging running apps, per-body gravity scale, Splat Budget Mode and Discard All."
+image: /img/social/new-in-playcanvas-editor-gravity-scale-inspector-and-splat-budget.jpg
 tags:
   - editor
   - physics
@@ -17,7 +19,7 @@ Alongside it: rigidbodies get a per-body **Gravity Scale**, Gaussian splats get 
 
 <!-- truncate -->
 
-### 🪂 Rigidbody Gravity Scale
+## 🪂 Rigidbody Gravity Scale
 
 Every dynamic rigidbody now has a **Gravity Scale**. It multiplies the world gravity for that one body: `1` is normal, `0` makes it ignore gravity entirely, and a negative value reverses it.
 
@@ -29,7 +31,7 @@ It's the field you want for balloons, floaty power-ups, low-gravity zones, or a 
 
 The field only shows when **Type** is **Dynamic**, alongside Mass and the damping and factor fields, because static and kinematic bodies aren't moved by gravity. Ammo has to be imported into the project, as for any rigidbody. Reference: the [rigidbody component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/rigidbody/) and the engine's [`RigidBodyComponent`](https://api.playcanvas.com/engine/classes/RigidBodyComponent.html).
 
-### 🔍 Launch with the Inspector
+## 🔍 Launch with the Inspector
 
 Hover the **Launch** button and there is a new **Inspector** option in the menu. With it ticked, the launched app opens with the [PlayCanvas Inspector](https://github.com/playcanvas/inspector) docked on the right: a debug panel that runs on your app's own engine and shows what it is actually doing.
 
@@ -41,7 +43,7 @@ The clip shows the workflow I keep reaching for. Run the physics scene, pause it
 
 The Inspector is read-only, apart from toggling entities on and off, pausing and stepping, and view-only overrides like render modes, wireframe and the flown camera, which it removes when it closes. It needs **Engine 2.23 or later**. On an older engine the launch page logs a warning and carries on without it. The option is remembered for you per project, and the Editor's MCP `launch:start` accepts `inspector: true` as well.
 
-### 🌫️ Splat Budget Mode and LOD Distances
+## 🌫️ Splat Budget Mode and LOD Distances
 
 Engine 2.23 changes how Gaussian splat LOD is chosen, and the Editor follows it. This partly reverses what I wrote two weeks ago, so to be precise about what moved:
 
@@ -56,7 +58,7 @@ The two modes decide who's in charge. **Target** raises detail until the scene's
 
 The caveat from 2.32 still applies: LOD only does anything on a **streamed SOG octree**. A single `.sog` or `.ply` is one level, so the fields are there but have nothing to switch between. Two neighbouring settings also have clearer descriptions now. **LOD Update Angle** only matters through **LOD Behind Penalty**. A higher **LOD Behind Penalty** also makes streamed LOD files load what's in front of the camera first. Reference: the [GSplat component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/gsplat/), [Rendering settings](https://developer.playcanvas.com/user-manual/editor/interface/settings/rendering/) and [`GSplatComponent`](https://api.playcanvas.com/engine/classes/GSplatComponent.html). Splat scene above and in the release video: Roman Parish by Andrii Shramko.
 
-### 🔥 Particle Use Fog and Use Tonemapping
+## 🔥 Particle Use Fog and Use Tonemapping
 
 The particle system component gets two new toggles, **Use Fog** and **Use Tonemapping**. Both are on by default, which is how particles have always rendered.
 
@@ -64,7 +66,7 @@ The particle system component gets two new toggles, **Use Fog** and **Use Tonema
 
 Turning **Use Fog** off lets a particle system ignore the scene's fog. Embers, magic, signal flares and UI-ish effects then keep their glow at any distance, while the geometry around them still fades into the mist. In the clip, the far lanterns and the firefly field burn straight through the fog with it off, and sink back into it with it on. **Use Tonemapping** does the same for tonemapping, for effects whose colours you want exactly as authored. Reference: the [particle system component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/particlesystem/) and [`ParticleSystemComponent`](https://api.playcanvas.com/engine/classes/ParticleSystemComponent.html).
 
-### ♻️ Discard All Changes (2.33)
+## ♻️ Discard All Changes (2.33)
 
 This one shipped in 2.33 and fits here rather than in a post of its own. The **Changes** tab in Version Control now has a **Discard All…** button next to **Open Full Diff**, which restores the branch to its latest checkpoint.
 
@@ -72,7 +74,7 @@ This one shipped in 2.33 and fits here rather than in a post of its own. The **C
 
 It's built so you can't do it by accident and lose something. The dialog has **Take a checkpoint of the current state first** ticked by default, so the work you are throwing away is still recoverable from History. Untick it and the dialog turns red, warns **This cannot be undone.**, and the button becomes **Discard Permanently**. The button only appears when the branch has a checkpoint, there are changes since it, and you have write access.
 
-### 🧩 Also since 2.32
+## 🧩 Also since 2.32
 
 A handful of smaller additions that did not need a section of their own:
 
@@ -84,7 +86,7 @@ A handful of smaller additions that did not need a section of their own:
 
 Everything else is itemised in the **[2.34.0 release notes](https://github.com/playcanvas/editor/releases/tag/v2.34.0)**.
 
-### 💚 Open Source, Top to Bottom
+## 💚 Open Source, Top to Bottom
 
 The Editor frontend, the Engine underneath it and the Inspector that docks beside your launched app are all MIT licensed and developed in the open. If something in this release is broken, missing or just awkward to use, the issue trackers and the pull request queues are the shortest routes to fixing it.
 
@@ -94,7 +96,7 @@ The Editor frontend, the Engine underneath it and the Inspector that docks besid
 
 Just getting started? The [User Manual](https://developer.playcanvas.com/user-manual/editor/) walks through the Editor end to end, and the [Physics documentation](https://developer.playcanvas.com/user-manual/physics/) covers the rigid bodies that Gravity Scale sits on top of.
 
-### 👂 Tell Us What You Find
+## 👂 Tell Us What You Find
 
 The Inspector makes it far easier to see what your app is really doing, so we expect you'll turn up things we haven't. If something behaves differently to how you expected, or the thing you actually needed did not make this release, say so — the [Discord](https://discord.gg/RSaMRzg) and the [forum](https://forum.playcanvas.com) are where we are, and we are [on X](https://x.com/playcanvas) too.
 

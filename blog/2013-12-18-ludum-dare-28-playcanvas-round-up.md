@@ -28,7 +28,7 @@ You only get one... body! And since you are a HUNGRY self-eating centipede, your
 
 [![Hungry Centipede](/img/ld28-hungry-centipede.jpg)](https://playcanv.as/p/LWXp9L6L/)
 
-### [Charitable Donation](http://apps.playcanvas.com/lizzip/ld28/charitabledonation), by [@LizzipFish](https://twitter.com/LizzipFish) ([Project link](https://playcanvas.com/user/lizzip/ld28))
+### [Charitable Donation](http://apps.playcanvas.com/lizzip/ld28/charitabledonation), by [@LizzipFish](https://twitter.com/LizzipFish)
 
 In this game you only have one coin/ball, you must use it to save as many people as possible. The game is based on a charity coin cascade, but it seems to be magical (or broken). Depending on where the coin lands, you might save people, or get more coins. Keep going until you run out of coins and save as many people as possible. In game, choose one of the top four slots to drop the ball through, then click 'DROP THE BALL!' to drop it.
 

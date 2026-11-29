@@ -2,6 +2,8 @@
 authors: will
 slug: new-in-supersplat-editor-3-0-rebuilt-on-webgpu
 title: "New in SuperSplat: Editor 3.0 Rebuilt on WebGPU"
+description: "SuperSplat Editor 3.0 is rebuilt on WebGPU to load far larger Gaussian splat scenes in less memory, with new selection tools and color grading."
+image: /img/social/new-in-supersplat-editor-3-0-rebuilt-on-webgpu.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -18,7 +20,7 @@ Last month we shipped **[the Publishing API](/new-in-supersplat-introducing-the-
 
 <!-- truncate -->
 
-### ⚡ The Editor, Rebuilt on WebGPU
+## ⚡ The Editor, Rebuilt on WebGPU
 
 Back in June, the SuperSplat Viewer got a **[compute-based WebGPU renderer](/new-in-supersplat-webgpu-and-streaming-bring-huge-performance-wins)** and a big jump in frame rate. SuperSplat 3.0 brings that same philosophy to the editor and goes a lot further. It's a ground-up rewrite of both the renderer and the editor's data model, and the editor is now **WebGPU only**:
 
@@ -46,7 +48,7 @@ Scenes that used to exhaust the browser now load and edit comfortably. And becau
 **SuperSplat 3.0 requires WebGPU.** It runs in current Chrome and Edge, Safari 26 or later and Firefox where WebGPU is enabled. On a browser without it (or with hardware acceleration disabled) the editor shows a clear startup message instead of loading. The 2.x editor is preserved on the [v2 branch](https://github.com/playcanvas/supersplat/tree/v2), whose last release is [v2.32.5](https://github.com/playcanvas/supersplat/releases/tag/v2.32.5).
 :::
 
-### 🎲 Stochastic Alpha: Responsive at Any Scale
+## 🎲 Stochastic Alpha: Responsive at Any Scale
 
 Sorting tens of millions of Gaussians every frame is the expensive part of rendering a splat. With 3.0, you don't have to pay for it while you're interacting. The new **Stochastic Alpha** mode renders Gaussians opaque and depth-tested with per-fragment coverage — a sort-free, order-independent technique — so orbiting, flying and editing stay fluid no matter how heavy the scene. The moment the scene settles, a fully sorted, blended frame is drawn, so what you see at rest is exact.
 
@@ -56,7 +58,7 @@ Here it is on a botanical garden scan of around **20 million Gaussians**:
 
 <video playsInline autoPlay muted loop controls src='/img/supersplat3-stochastic-alpha.mp4' style={{width: '100%', height: 'auto'}} />
 
-### 🖌️ Sphere Brush Selection
+## 🖌️ Sphere Brush Selection
 
 Selecting the parts of a scene you care about is most of the work of editing a splat, so 3.0 adds a new tool for it. The **Sphere Brush** (`Shift+B`) lets you paint a selection directly onto surfaces in 3D. Every point of your stroke is depth-picked to a world position, forming a path that Gaussians are tested against on the GPU. The brush radius maps to a real-world size at the surface you're painting, and strokes split automatically across depth discontinuities — so the brush follows the surface rather than selecting straight through the scene. You get the object you painted, not everything behind it.
 
@@ -64,13 +66,13 @@ Selecting the parts of a scene you care about is most of the work of editing a s
 
 Brush size is shared with the 2D brush (`[` and `]`, or `Alt` + mouse wheel) and the usual add, remove and intersect modifiers apply. The rest of selection has been redesigned around it. The old surface/through toggle is replaced by two independent switches on the bottom toolbar: **Selection Depth** (`N`) picks only splats on the visible surface, and **Selection Footprint** (`M`) tests whole Gaussian footprints instead of centers. Every 2D and 3D selection tool honors both, and footprint selection runs on a GPU intersect pass. Zero-alpha splats are now selectable too. Lasso and polygon, and flood and eyedropper, are grouped into **press-and-hold** buttons that remember the last tool you used, with refreshed icons for the brush, box and sphere tools.
 
-### 🎨 Color Adjustments on Selections
+## 🎨 Color Adjustments on Selections
 
 Color grading has moved home. The **Colors** section now lives in the Scene Manager on the left, right under Transform, because that's where the rest of your current splat's state is. More importantly, color edits now **apply to your selection** — not just the whole scene. Select the part you want to change, adjust **Tint**, **Temperature**, **Saturation**, **Brightness**, **Black Point**, **White Point** or **Transparency**, and watch the result preview live in the viewport. When you're happy, hit `Apply` to bake it in, or `Reset` to start over. With nothing selected, the grade applies to the whole splat as before.
 
 <video playsInline autoPlay muted loop controls src='/img/supersplat3-color-selection.mp4' style={{width: '100%', height: 'auto'}} />
 
-### 👁️ The New Appearance Panel
+## 👁️ The New Appearance Panel
 
 How you *see* a splat while editing it matters as much as how you edit it. The new **Appearance** panel in the right toolbar puts all of that in one place. Under **Display**, toggle **Gaussians**, **Centers** and **Rings** on and off, set the center size and ring thickness, and choose how strongly unselected and selected Gaussians are tinted on each surface. Under **Selection**, pick the selection color and choose whether selected Gaussians show centers, rings and an outline. Every option has a help tooltip with its shortcut.
 
@@ -80,7 +82,7 @@ One behavior change to know about: **display overlays are now off by default**, 
 
 Viewport state has a new home too. The eye button in the right toolbar opens **Overlays** — grid and planes, bounding box and dimensions, camera poses, camera info and a **Frame Timings** diagnostic that graphs live GPU frame time with min, median and p95 over the last second. That leaves `Preferences` (formerly `Settings`) for what it should be: application preferences.
 
-### 🧰 And More
+## 🧰 And More
 
 3.0 is a big release and there's plenty more in it:
 
@@ -104,7 +106,7 @@ The full list is in the **[3.0.0 release notes](https://github.com/playcanvas/su
 
 :::
 
-### 💚 Free and Open Source
+## 💚 Free and Open Source
 
 SuperSplat and the PlayCanvas Engine are **free and open source** under the MIT license. We believe the best tools for 3D on the web should be accessible to everyone — and the best way to make them better is together. Report an issue, open a pull request or just star the repo to show your support. ⭐
 
@@ -115,7 +117,7 @@ SuperSplat and the PlayCanvas Engine are **free and open source** under the MIT 
 
 New to Gaussian splatting on PlayCanvas? Our [Gaussian Splatting documentation](https://developer.playcanvas.com/user-manual/gaussian-splatting/) is the best place to get started, and the [SuperSplat user guide](https://developer.playcanvas.com/user-manual/gaussian-splatting/editing/supersplat/) covers every tool in the editor.
 
-### 👂 We Want to Hear from You
+## 👂 We Want to Hear from You
 
 Open **[superspl.at/editor](https://superspl.at/editor)**, drop in your heaviest scene and tell us how it feels. What should 3.1 bring? Come and find us on the [PlayCanvas Discord](https://discord.com/invite/T3pnhRTTAY) or [ping us on X](https://x.com/playcanvas) — it's where the world's best splat creators hang out and we'd love to have you there.
 

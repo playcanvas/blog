@@ -2,6 +2,8 @@
 authors: dave
 slug: changes-for-25th-november
 title: Changes for 25th November
+tags:
+  - release-notes
 ---
 
 Here are this week's important changes!

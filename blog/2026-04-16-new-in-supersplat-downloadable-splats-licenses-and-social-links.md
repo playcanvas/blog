@@ -2,6 +2,8 @@
 authors: will
 slug: new-in-supersplat-downloadable-splats-licenses-and-social-links
 title: "New in SuperSplat: Downloadable Splats, Licenses and Social Links"
+description: "SuperSplat now lets creators offer downloadable splats, choose Creative Commons licenses and add social links to their profiles."
+image: /img/social/new-in-supersplat-downloadable-splats-licenses-and-social-links.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -11,7 +13,7 @@ Last month we shipped **[Walk Mode, Streamed LOD and Easy Upload](/new-in-supers
 
 <!-- truncate -->
 
-### 📥 Downloadable Splats
+## 📥 Downloadable Splats
 
 Splat owners can now make their scenes **downloadable**. Open the Manage page for any of your published splats, flip the toggle and your audience can grab the files directly from the scene page. You can download the **source file** we host or, when you need maximum compatibility with other software, download it as a **PLY**. Each scene tracks its **download count** so you can see how popular your work is.
 
@@ -27,7 +29,7 @@ Downloaded splats can be used anywhere — in your own apps, research projects o
 
 <video playsInline autoPlay muted loop controls src='/img/supersplat-to-playcanvas.mp4' style={{width: '100%', height: 'auto'}} />
 
-### 📜 Creative Commons Licenses
+## 📜 Creative Commons Licenses
 
 Sharing your splats is great — but you should be able to decide *how* they're used. You can now assign a **Creative Commons license** to any downloadable splat, choosing from six CC 4.0 variants:
 
@@ -42,7 +44,7 @@ Sharing your splats is great — but you should be able to decide *how* they're 
 
 The download dialog displays official **CC icons** alongside a ready-to-copy **credit line**, making it easy for anyone who downloads your work to give proper attribution. A **machine-readable license link** is also embedded in the published scene so tools and search engines can pick it up automatically.
 
-### 🔗 Social Profile Links
+## 🔗 Social Profile Links
 
 Let the community know who you are. You can now add social links to your profile — **Website**, **X**, **LinkedIn** and **YouTube** — from your [PlayCanvas account settings](https://playcanvas.com/account).
 
@@ -50,7 +52,7 @@ Let the community know who you are. You can now add social links to your profile
 
 Your social icons will appear on your **SuperSplat user page** right alongside your published splats, making it easy for visitors to follow your work across the web.
 
-### 💚 Free and Open Source
+## 💚 Free and Open Source
 
 SuperSplat, SplatTransform and the PlayCanvas Engine are all **free and open source** under the MIT license. We believe the best tools for 3D on the web should be accessible to everyone.
 
@@ -61,7 +63,7 @@ If you're building a splat-based application, we'd love for you to build it on P
 - [SuperSplat Viewer](https://github.com/playcanvas/supersplat-viewer)
 - [SplatTransform](https://github.com/playcanvas/splat-transform)
 
-### 👂 We Want to Hear from You
+## 👂 We Want to Hear from You
 
 What do you think of the new features? What would you like to see next? Come and join us on the [PlayCanvas Discord](https://discord.com/invite/T3pnhRTTAY) — it's where the world's best splat creators hang out and we'd love to have you there.
 

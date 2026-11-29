@@ -7,7 +7,7 @@ tags:
   - vr
 ---
 
-Today we've launched a new [library](https://github.com/playcanvas/webvr) and [developer tutorial](https://developer.playcanvas.com/tutorials/cardboard-vr/) and [sample project](https://playcanvas.com/project/389453/overview/tutorial-cardboard-vr) showing you how to implement your own Cardboard VR web applications using PlayCanvas.
+Today we've launched a new [library](https://github.com/playcanvas/webvr) and [developer tutorial](https://developer.playcanvas.com/user-manual/xr/) and [sample project](https://playcanvas.com/project/389453/overview/tutorial-cardboard-vr) showing you how to implement your own Cardboard VR web applications using PlayCanvas.
 
 ![cardboard-vr](/img/cardboard-vr.jpg)
 
@@ -23,6 +23,6 @@ Our [demonstration project](https://playcanvas.com/project/389453/overview/tutor
     <iframe loading="lazy" src="https://playcanv.as/p/ktssxBWc/" title="360 lookaround camera" webkitallowfullscreen="true" mozallowfullscreen="true" allow="autoplay" allowfullscreen="true" allowvr="" scrolling="no" frameborder="0" />
 </div>
 
-On a mobile device just tap the view above to enable the Cardboard VR mode. Our [tutorial](https://developer.playcanvas.com/tutorials/cardboard-vr/) will walk you through how to add VR to your projects.
+On a mobile device just tap the view above to enable the Cardboard VR mode. Our [tutorial](https://developer.playcanvas.com/user-manual/xr/) will walk you through how to add VR to your projects.
 
 This is the start of VR support in PlayCanvas and we'll be working to integrate Cardboard VR and WebVR closer into the editor as they get more popular.

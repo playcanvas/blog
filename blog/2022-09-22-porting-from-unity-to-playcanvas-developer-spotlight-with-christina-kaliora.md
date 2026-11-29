@@ -7,7 +7,7 @@ tags:
   - spotlight
 ---
 
-[![](/img/developer-spotlight-christina-home.jpg)](/img/developer-spotlight-christina-home.jpg)
+[![A 3D coding room scene by Christina Kaliora](/img/developer-spotlight-christina-home.jpg)](/img/developer-spotlight-christina-home.jpg)
 
 Welcome to Developer Spotlight! A new series of blog articles where we talk to developers about how they use PlayCanvas and showcase the fantastic work they are doing on the Web.
 

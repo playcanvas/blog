@@ -2,6 +2,9 @@
 authors: will
 slug: intel-gives-html5-some-love-at-the-buzz-workshop
 title: Intel gives HTML5 some love at the Buzz Workshop
+tags:
+  - event
+  - html5
 ---
 
 Last Thursday, Intel staged one heck of an awesome event in London: 'The Buzz Workshop: Be Mobile'. It was essentially a mini-conference that consisted of talks given by industry experts, a panel and even an indie game pitch event.

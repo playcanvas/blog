@@ -2,6 +2,9 @@
 authors: dave
 slug: introduction-to-playcanvas
 title: Introduction to PlayCanvas
+tags:
+  - news
+  - engine
 ---
 
 ## What is PlayCanvas?

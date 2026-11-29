@@ -2,6 +2,8 @@
 authors: christy
 slug: playcanvas-update-200614
 title: PlayCanvas Update 20/06/14
+tags:
+  - release-notes
 ---
 
 Now it really has been a busy week for us and we have so much to tell you about. Here's a run down on improvements to the engine and what happened behind the scenes at [PlayCanvas](https://playcanvas.com/) this week.

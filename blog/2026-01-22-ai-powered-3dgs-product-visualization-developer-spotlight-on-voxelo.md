@@ -2,6 +2,8 @@
 authors: will
 slug: ai-powered-3dgs-product-visualization-developer-spotlight-on-voxelo
 title: "AI-Powered 3DGS Product Visualization - Developer Spotlight on Voxelo"
+description: "Voxelo.ai uses AI and 3D Gaussian splatting to make photorealistic product visualization easy. The team explains how they built it with PlayCanvas."
+image: /img/social/ai-powered-3dgs-product-visualization-developer-spotlight-on-voxelo.jpg
 tags:
   - gaussian-splats
   - spotlight

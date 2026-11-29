@@ -43,9 +43,9 @@ Remember our [awesome glTF 2.0 Viewer](https://blog.playcanvas.com/playcanvas-la
 
 ![Open In Viewer](/img/editor-open-in-viewer.gif)
 
-Also, we have exposed [Animation Import Settings under Asset Tasks](https://developer.playcanvas.com/user-manual/assets/animation/) in project settings. These will allow developers to adjust a balance between animation quality and fidelity against file size.
+Also, we have exposed [Animation Import Settings under Asset Tasks](https://developer.playcanvas.com/user-manual/editor/interface/settings/asset-import/#animation-import) in project settings. These will allow developers to adjust a balance between animation quality and fidelity against file size.
 
-![Animation Import Settings](https://developer.playcanvas.com/images/user-manual/assets/animation/animation-import-settings.png)
+![Animation Import Settings](https://developer.playcanvas.com/img/user-manual/assets/animation/animation-import-settings.webp)
 
 Our next steps are to add support for viewing and editing a model hierarchy in the Editor which will lead onto support for the importing of GLB files.
 

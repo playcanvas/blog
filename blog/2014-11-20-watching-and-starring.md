@@ -2,6 +2,8 @@
 authors: dave
 slug: watching-and-starring
 title: Watching and Starring
+tags:
+  - community
 ---
 
 Today we've added a new feature to help us bring the best projects and games from PlayCanvas to the fore.
