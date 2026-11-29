@@ -2,6 +2,8 @@
 authors: will
 slug: from-iphone-video-to-photorealistic-3d-digital-twin-developer-spotlight-on-solaya
 title: "From iPhone Video to Photorealistic 3D Digital Twin - Developer Spotlight on Solaya"
+description: "Solaya turns a short iPhone video into a photorealistic 3D digital twin in under an hour, rendered with PlayCanvas for brands like Rimowa."
+image: /img/social/from-iphone-video-to-photorealistic-3d-digital-twin-developer-spotlight-on-solaya.jpg
 tags:
   - gaussian-splats
   - spotlight

@@ -2,6 +2,9 @@
 authors: dave
 slug: humble-game-making-bundle
 title: Humble Game Making Bundle
+tags:
+  - news
+  - partnership
 ---
 
 PlayCanvas is delighted to be part of the [Humble Game Making Bundle](https://www.humblebundle.com/).

@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-we-challenge-you-to-a-jewel
 title: PLAYHACK - We challenge you to a jewel!
+tags:
+  - playhack
 ---
 
 [![PLAYHACK BANNER_1](/img/PLAYHACK-BANNER_1.jpg)](/img/PLAYHACK-BANNER_1.jpg)

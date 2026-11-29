@@ -2,6 +2,8 @@
 authors: christy
 slug: playcanvas-update
 title: PlayCanvas Update 13/06/14
+tags:
+  - release-notes
 ---
 
 [![construction_kit-001](/img/construction_kit-001.jpg)](/img/construction_kit-001.jpg)

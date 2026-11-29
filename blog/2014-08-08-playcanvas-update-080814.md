@@ -2,6 +2,8 @@
 authors: adam
 slug: playcanvas-update-080814
 title: PlayCanvas Update 08/08/14
+tags:
+  - release-notes
 ---
 
 This week, we're preparing to attend gamescom, GDC Europe and SIGGRAPH. Here's a quick reminder:

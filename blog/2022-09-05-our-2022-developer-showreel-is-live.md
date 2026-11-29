@@ -2,6 +2,8 @@
 authors: steven
 slug: our-2022-developer-showreel-is-live
 title: Our 2022 developer showreel is live!
+tags:
+  - showcase
 ---
 
 Welcome to our 2022 showcase, showing some of the very best WebGL browser games and experiences made with PlayCanvas!
@@ -33,4 +35,4 @@ We would like to thank our users that have allowed us to show their awesome cont
 - [Party Space](https://www.party.space/)
 - [How Not to Suck at Money](https://hntsam.com/) by Invesco QQQ, Preloaded
 
-See more games and experiences on [Made with PlayCanvas](https://developer.playcanvas.com/user-manual/made-with-playcanvas/)!
+See more games and experiences on [Made with PlayCanvas](https://developer.playcanvas.com/user-manual/getting-started/made-with-playcanvas/)!

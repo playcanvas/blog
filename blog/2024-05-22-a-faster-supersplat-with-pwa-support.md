@@ -2,6 +2,8 @@
 authors: will
 slug: a-faster-supersplat-with-pwa-support
 title: "A Faster SuperSplat with PWA Support"
+description: "The latest SuperSplat makes editing 3D Gaussian splats faster and adds PWA support, so you can install it and open PLY files from your desktop."
+image: /img/social/a-faster-supersplat-with-pwa-support.jpg
 tags:
   - gaussian-splats
   - supersplat

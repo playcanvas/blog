@@ -2,6 +2,9 @@
 authors: dave
 slug: build-a-game-for-a-loved-one-this-month
 title: Build a game for a loved one this month.
+tags:
+  - community
+  - game
 ---
 
 Our most popular PLAYHACK ever finishes today. Last month's gem challenge sparked your creativity and led to over 30 forks of the project.

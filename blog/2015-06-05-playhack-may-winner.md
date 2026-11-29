@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-may-winner
 title: PLAYHACK May Winner
+tags:
+  - playhack
 ---
 
 [![Desert Moon Defender](/img/desert-defender-small.png)](https://playcanv.as/p/LxkNoQ1D)

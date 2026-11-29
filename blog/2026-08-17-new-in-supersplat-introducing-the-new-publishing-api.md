@@ -2,6 +2,8 @@
 authors: will
 slug: new-in-supersplat-introducing-the-new-publishing-api
 title: "New in SuperSplat: Introducing the New Publishing API"
+description: "A new SuperSplat publishing API lets capture apps, scanners and training pipelines upload Gaussian splats straight to superspl.at."
+image: /img/social/new-in-supersplat-introducing-the-new-publishing-api.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -28,7 +30,7 @@ Last month we shipped **[Vibe Code Splat Apps, 360° Video and splat-transform 3
     </a>
 </div>
 
-### 🔌 The Publishing API
+## 🔌 The Publishing API
 
 Until now, getting a splat onto SuperSplat meant exporting a file from whatever tool you trained it in, then uploading it by hand. For a large scene that's a multi-gigabyte round trip — and it's the least interesting part of anyone's workflow.
 
@@ -43,7 +45,7 @@ It's all documented in the new **[API & Integrations guide](https://developer.pl
 
 Now for the fun part — three tools that already use it.
 
-### 🥽 Teleport by Varjo
+## 🥽 Teleport by Varjo
 
 **[Teleport](https://get.teleport.varjo.com/)** is Varjo's 3D reconstruction platform. It takes phone images, 360 video or up to 10,000 drone images, and trains georeferenced Gaussian splats up to 100 million splats. It's API-first, so teams wire it into their own pipelines. Finished scenes publish directly to SuperSplat.
 
@@ -63,7 +65,7 @@ No lidar rig, no drone — just a phone. Splat by [jjames](https://superspl.at/u
 
 Browse everything the community is making with it in the **[Teleport by Varjo collection](https://superspl.at/explore/software/teleport-by-varjo)**.
 
-### 📡 XGRIDS LCC Studio
+## 📡 XGRIDS LCC Studio
 
 **[XGRIDS](https://www.xgrids.com/)** builds handheld lidar scanners, and **Lixel CyberColor Studio** — LCC Studio — is the desktop software that turns those scans into splats. Publishing is now built right in.
 
@@ -73,7 +75,7 @@ Open **My Models**, pick a model and publish it to **SuperSplat**. Paste your ac
 
 See what LCC Studio users are publishing in the **[LCC Studio collection](https://superspl.at/explore/software/lcc-studio)**.
 
-### 💡 LichtFeld Studio
+## 💡 LichtFeld Studio
 
 **[LichtFeld Studio](https://lichtfeld.io/)** is a fast, open source Gaussian splat trainer — and this integration is one we built ourselves. The **[SuperSplat plugin for LichtFeld Studio](https://github.com/playcanvas/supersplat-lichtfeld-plugin)** is developed and maintained by the PlayCanvas team, MIT licensed and open source like everything else we ship.
 
@@ -83,7 +85,7 @@ The plugin adds a **SuperSplat** tab alongside Rendering and Training. Sign in o
 
 Have a look at the **[LichtFeld Studio collection](https://superspl.at/explore/software/lichtfeld-studio)** to see what it's producing. And because we wrote it, the plugin doubles as the **reference implementation** of the API — if you're building your own integration, that repo is the fastest way to see the entire flow working end to end.
 
-### 🤝 Why Build a SuperSplat Integration?
+## 🤝 Why Build a SuperSplat Integration?
 
 If you make a capture app, a scanner, a trainer or a reconstruction pipeline, here's the case for wiring SuperSplat publishing into it.
 
@@ -96,7 +98,7 @@ If you make a capture app, a scanner, a trainer or a reconstruction pipeline, he
 
 Start with the **[API & Integrations guide](https://developer.playcanvas.com/user-manual/supersplat/api-integrations/)**. And if you're building an integration, come and tell us about it on [Discord](https://discord.com/invite/T3pnhRTTAY) — we'll help you get it shipped.
 
-### 💚 Free and Open Source
+## 💚 Free and Open Source
 
 SuperSplat, SplatTransform and the PlayCanvas Engine are all **free and open source** under the MIT license. We believe the best tools for 3D on the web should be accessible to everyone.
 
@@ -109,7 +111,7 @@ If you're building a splat-based application, we'd love for you to build it on P
 
 New to Gaussian splatting on PlayCanvas? Our [Gaussian Splatting documentation](https://developer.playcanvas.com/user-manual/gaussian-splatting/) is the best place to get started.
 
-### 👂 We Want to Hear from You
+## 👂 We Want to Hear from You
 
 What do you think of the new features? What would you like to see next? Come and join us on the [PlayCanvas Discord](https://discord.com/invite/T3pnhRTTAY) — it's where the world's best splat creators hang out and we'd love to have you there.
 

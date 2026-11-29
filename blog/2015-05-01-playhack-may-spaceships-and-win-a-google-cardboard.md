@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-may-spaceships-and-win-a-google-cardboard
 title: 'PLAYHACK May: Spaceships and win a Google Cardboard'
+tags:
+  - playhack
 ---
 
 [![ships_small](/img/ships_small.jpg)](/img/ships_small.jpg)

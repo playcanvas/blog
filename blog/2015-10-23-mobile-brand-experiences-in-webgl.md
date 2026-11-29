@@ -2,6 +2,9 @@
 authors: dave
 slug: mobile-brand-experiences-in-webgl
 title: Mobile Brand Experiences in WebGL
+tags:
+  - showcase
+  - mobile
 ---
 
 <div className="iframe-container">

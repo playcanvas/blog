@@ -3,9 +3,9 @@ authors: donovan
 slug: building-the-grace-cathedral-experience
 title: "Building the Grace Cathedral Experience"
 description: "A look at how we built the Grace Cathedral experience using streamed SOG, WebGPU-first rendering and custom shader effects."
+image: /img/social/building-the-grace-cathedral-experience.jpg
 tags:
   - gaussian-splats
-  - playcanvas
   - webgpu
   - supersplat
 ---

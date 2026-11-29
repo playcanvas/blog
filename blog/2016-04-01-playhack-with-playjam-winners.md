@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-with-playjam-winners
 title: 'PLAYHACK with PlayJam: Winners'
+tags:
+  - playhack
 ---
 
 It's finally over. The games were completed a few weeks ago and 6 judges have toiled over the games and struggled to grade and rate them. But we have a decision and boy it was close...
@@ -54,6 +56,6 @@ A few special mentions to games that caught the judges attention but didn't qui
 
 We've put together a special page which has every "game" that entered.
 
-[Go and try them out](https://playcanvas.com/explore/playhack-2016-02)
+Go and try them out!
 
 Don't forget to show the creators some love and star the projects you like!

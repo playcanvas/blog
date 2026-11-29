@@ -2,6 +2,8 @@
 authors: will
 slug: massive-upgrade-for-the-playcanvas-developer-site
 title: Massive Upgrade for the PlayCanvas Developer Site
+description: "The PlayCanvas Developer Site and API Reference have been rebuilt on Docusaurus and TypeDoc, with powerful search, dark mode and easier navigation."
+image: /img/social/massive-upgrade-for-the-playcanvas-developer-site.jpg
 tags:
   - documentation
   - tutorial

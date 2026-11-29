@@ -24,14 +24,14 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "docusaurus build",
+    "build": "docusaurus build && node scripts/legacy-feed.mjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
-    "lint": "markdownlint-cli2 \"blog/**/*.md\" README.md"
+    "lint": "markdownlint-cli2 \"blog/**/*.md\" README.md && node scripts/check-front-matter.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "^3.10.2",

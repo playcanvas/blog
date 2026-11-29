@@ -2,6 +2,7 @@
 authors: kris
 slug: playcanvas-editor-frontend-is-now-open-source
 title: "PlayCanvas Editor Frontend is now Open Source"
+description: "The PlayCanvas Editor frontend is now open source under the MIT license. Here is why we did it and how you can contribute on GitHub."
 tags:
   - editor
   - ui
@@ -24,7 +25,7 @@ The PlayCanvas Editor Frontend is [open-sourced under an MIT license on GitHub](
 
 ---
 
-### ✅ Why Open Source the Editor Frontend?
+## ✅ Why Open Source the Editor Frontend?
 
 Open sourcing the Editor Frontend brings a host of benefits, not just for us, but for the entire PlayCanvas community:
 
@@ -35,11 +36,11 @@ Open sourcing the Editor Frontend brings a host of benefits, not just for us, bu
 
 ---
 
-### 🛠️ Local Development & Contributing
+## 🛠️ Local Development & Contributing
 
 We've made it easier than ever to get started with local development and contribute to the Editor Frontend. For detailed setup instructions, please refer to the [README](https://github.com/playcanvas/editor/blob/main/README.md) in the repository.
 
-#### Built on Open Source Foundations
+### Built on Open Source Foundations
 
 The PlayCanvas Editor is built upon a foundation of powerful open-source libraries:
 
@@ -60,7 +61,7 @@ We've focused on significant improvements to the codebase to make it more access
 
 ---
 
-### 👨‍💻 Join Our Open Source Mission
+## 👨‍💻 Join Our Open Source Mission
 
 We proudly provide the PlayCanvas Editor Frontend as an open-source project. This is just the beginning of a new chapter for the Editor, and we invite you to be a part of it. The PlayCanvas community has always been at the forefront of innovation, and we believe that this open-source initiative will further accelerate our collective progress.
 
@@ -68,6 +69,6 @@ Join us in shaping the future of the PlayCanvas Editor by submitting issues, cre
 
 ---
 
-### 👂 Your Feedback Matters
+## 👂 Your Feedback Matters
 
 We're incredibly excited about this new phase for the PlayCanvas Editor. Your feedback is invaluable as we continue this open-source journey. What features are you most excited to contribute to, or what would you love to see next? Share your thoughts on our [Forum](https://forum.playcanvas.com) or [ping us on X](https://twitter.com/playcanvas)!

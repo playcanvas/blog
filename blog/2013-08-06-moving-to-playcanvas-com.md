@@ -2,6 +2,8 @@
 authors: dave
 slug: moving-to-playcanvas-com
 title: Moving to playcanvas.com
+tags:
+  - news
 ---
 
 We've moved! Long live [playcanvas.com](https://playcanvas.com)!

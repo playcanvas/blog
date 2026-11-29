@@ -2,6 +2,8 @@
 authors: will
 slug: supersplat-3dgs-viewer-is-now-open-source
 title: "SuperSplat 3DGS Viewer is now Open Source"
+description: "The SuperSplat Viewer, the 3D Gaussian splat viewer behind superspl.at, is now open source under the MIT license. Try it and build on it."
+image: /img/social/supersplat-3dgs-viewer-is-now-open-source.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -21,7 +23,7 @@ Since its initial release back in November 2023, [SuperSplat](https://superspl.a
 
 It allows you to publish your splats to our [superspl.at](https://superspl.at/) domain or download the SuperSplat Viewer for self-hosting. Regardless of which option you choose, you get the same viewer experience, giving you total flexibility. But while the SuperSplat Editor has been open source from the beginning, SuperSplat's web-based viewer has not. That changes today with the release of the viewer on [GitHub](https://github.com/playcanvas/supersplat-viewer) (under the MIT license).
 
-### ✅ Viewer Features
+## ✅ Viewer Features
 
 So why use the SuperSplat Viewer to publish your splats? There are a lot of great reasons! Here is a run down:
 
@@ -35,10 +37,10 @@ So why use the SuperSplat Viewer to publish your splats? There are a lot of grea
 
 And this is just the beginning. We have ambitious plans for the viewer with exciting features just around the corner. So what's next? Well, one feature we are excited about is **annotations**, meaning you will be able to place informational panels within your scenes. Subscribe to the repo to get notified about new releases.
 
-### 👨‍💻 Our Open Source Mission
+## 👨‍💻 Our Open Source Mission
 
 We proudly provide the SuperSplat Viewer as an MIT-licensed open source project. The 3D Gaussian Splat community has made impressive strides over the past 18 months, largely due to open collaboration. Join us in shaping the future by submitting issues, creating pull requests, or simply starring [our GitHub repo](https://github.com/playcanvas/supersplat-viewer)! ⭐
 
-### 👂 Your Feedback Matters
+## 👂 Your Feedback Matters
 
 We hope you approve of this latest update to our open source journey! The SuperSplat community has grown tremendously, and your feedback is invaluable. What features would you love to see next? Share your thoughts on our [Discord](https://discord.com/invite/T3pnhRTTAY) or [ping us on X](https://x.com/playcanvas)!

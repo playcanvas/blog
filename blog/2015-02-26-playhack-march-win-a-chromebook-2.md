@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-march-win-a-chromebook-2
 title: PLAYHACK March - Win a Chromebook 2
+tags:
+  - playhack
 ---
 
 This month we have an extra special PLAYHACK, our monthly game jam, to announce. We've teamed up with **ARM**, to bring you both a excellent new 3D Model to start your game with, but also an excellent prize.

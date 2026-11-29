@@ -2,6 +2,8 @@
 authors: christy
 slug: playcanvas-in-2014-a-year-in-review
 title: 'PlayCanvas in 2014: A Year In Review'
+tags:
+  - year-in-review
 ---
 
 **In 2011, PlayCanvas started its journey as the world's first cloud-hosted game development platform, and over three years later we’re still giving you the next generation toolset to build, share and play video games.**

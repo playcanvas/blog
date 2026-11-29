@@ -2,6 +2,8 @@
 authors: dave
 slug: the-devlog-playcanvas-community-feature
 title: The DevLog - PlayCanvas Community Feature
+tags:
+  - community
 ---
 
 We've just rolled out the Developer Log or DevLog. The first of several community features coming soon into PlayCanvas.

@@ -2,6 +2,8 @@
 authors: adam
 slug: playcanvas-update-25714
 title: PlayCanvas Update 25/7/14
+tags:
+  - release-notes
 ---
 
 Welcome back PlayCanvas fans. We have a few new developments, so here are the updates for this week.

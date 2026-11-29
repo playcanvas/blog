@@ -8,7 +8,7 @@ tags:
   - workflow
 ---
 
-![](/img/Templates-static-image.jpg)
+![Template assets in the PlayCanvas Editor](/img/Templates-static-image.jpg)
 
 It’s finally here! The PlayCanvas team is very excited to announce the public release of our new Templates feature! 🎉
 

@@ -2,6 +2,8 @@
 authors: dave
 slug: playcanvas-feature-update
 title: PlayCanvas Feature Update
+tags:
+  - release-notes
 ---
 
 New features have dropped: Entity Materials and Shader Assets!

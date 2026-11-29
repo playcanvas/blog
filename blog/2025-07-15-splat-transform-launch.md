@@ -2,10 +2,12 @@
 authors: will
 slug: introducing-splat-transform-cli-tool
 title: "Introducing SplatTransform: The Ultimate CLI Tool for 3D Gaussian Splats"
+description: "SplatTransform is a new open-source CLI tool for converting, transforming and optimizing 3D Gaussian splats from the command line."
+image: /img/social/introducing-splat-transform-cli-tool.jpg
 tags:
   - tools
   - gaussian-splats
-  - splattransform
+  - splat-transform
   - cli
   - open-source
 ---

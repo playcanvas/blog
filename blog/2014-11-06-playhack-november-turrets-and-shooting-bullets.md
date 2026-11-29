@@ -2,6 +2,9 @@
 authors: dave
 slug: playhack-november-turrets-and-shooting-bullets
 title: PLAYHACK November - Turrets and shooting bullets
+tags:
+  - playhack
+  - tutorial
 ---
 
 As this is our first PLAYHACK we thought it would be sensible to start with a few tips and tutorials to get you going. We’ll follow up with more of these throughout the week. Don’t forget, these are just examples. You can make **any** game you like.

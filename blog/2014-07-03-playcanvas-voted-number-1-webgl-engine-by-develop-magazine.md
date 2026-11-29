@@ -2,6 +2,9 @@
 authors: christy
 slug: playcanvas-voted-number-1-webgl-engine-by-develop-magazine
 title: PlayCanvas Voted the Leading WebGL Engine
+tags:
+  - news
+  - webgl
 ---
 
 [![develop 1001-003](/img/develop-1001-003.jpg)](/img/develop-1001-003.jpg)

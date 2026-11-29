@@ -2,6 +2,8 @@
 authors: christy
 slug: playcanvas-update-211114
 title: PlayCanvas Update 21/11/14
+tags:
+  - release-notes
 ---
 
 We haven't been keeping up our weekly update as much as we really should and for that we are eternally sorry. However, from a new particle system beta to the even newer watching and starring functions this week is no disappointment. Lets go!
@@ -49,7 +51,7 @@ We [announced](https://blog.playcanvas.com/3d-asset-store-propsplanet-upgrades-f
 
 #### PlayHack
 
-There is little **over a week to go till the first PlayHack Game Jam closes**, but it's never too late to enter! Find out everything you need to know [**here**](https://blog.playcanvas.com/category/playhack/).
+There is little **over a week to go till the first PlayHack Game Jam closes**, but it's never too late to enter! Find out everything you need to know [**here**](/tags/playhack/).
 
 ### Stay In The Loop
 

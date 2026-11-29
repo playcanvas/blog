@@ -18,6 +18,6 @@ However if the fate of your game rests on being between our increments, have no 
 
 [![Snap Button on Toolbar](/img/editor-toolbar-snap.png)](/img/editor-toolbar-snap.png)
 
-Read more in the [User Manual](https://developer.playcanvas.com/user-manual/editor/settings/).
+Read more in the [User Manual](https://developer.playcanvas.com/user-manual/editor/interface/settings/).
 
 Happy Snapping!

@@ -2,6 +2,8 @@
 authors: dave
 slug: playcanvas-update-2192014
 title: PlayCanvas Update 21/9/2014
+tags:
+  - release-notes
 ---
 
 **New news and old news: plans, iOS support, etc.**

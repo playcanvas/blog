@@ -2,6 +2,8 @@
 authors: will
 slug: playcanvas-in-2016-webgl-everywhere
 title: PlayCanvas in 2016 - WebGL Everywhere
+tags:
+  - year-in-review
 ---
 
 Farewell, 2016! It seems that WebGL was everywhere last year, spreading across every corner of the web. And this added up to PlayCanvas’ best year yet!

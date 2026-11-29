@@ -2,6 +2,8 @@
 authors: will
 slug: playcanvas-adopts-sogs-for-20x-3dgs-compression
 title: "PlayCanvas Adopts SOGS for 20x 3DGS Compression"
+description: "PlayCanvas Engine 2.7.5 adds Self-Organizing Gaussians (SOGS), a compression format that shrinks 3D Gaussian splat data by over 20x."
+image: /img/social/playcanvas-adopts-sogs-for-20x-3dgs-compression.jpg
 tags:
   - gaussian-splats
   - supersplat
@@ -21,13 +23,13 @@ _**[RUN FULLSCREEN IN A NEW TAB](https://playcanv.as/p/Zp9Oh1ia/)**_
 
  The church scene above was originally a **1GB PLY file containing 4 million Gaussians** - not at all suitable for the web or mobile! **Using SOGS, we can serve up the scene in just 55MB!** Read on to find out how.
 
-### Introduction to Self-Organizing Gaussians
+## Introduction to Self-Organizing Gaussians
 
 3D Gaussian Splatting has taken the real-time graphics world by storm, offering breathtaking photorealism. But as many developers have discovered, the incredible detail comes at a cost: massive file sizes. A typical high-quality scene can easily run into hundreds of megabytes, making them challenging for web delivery, mobile experiences, and quick load times.
 
 This is precisely the problem that [Self-Organizing Gaussians](https://github.com/fraunhoferhhi/Self-Organizing-Gaussians), a groundbreaking compression technique from [Wieland Morgenstern](https://wieland.morgenst.de/) at [Fraunhofer HHI](https://www.hhi.fraunhofer.de/en/index.html), sets out to solve.
 
-### The Core Challenge: Taming the Data Deluge
+## The Core Challenge: Taming the Data Deluge
 
 Each individual Gaussian in a 3DGS scene stores multiple parameters:
 
@@ -40,7 +42,7 @@ Each individual Gaussian in a 3DGS scene stores multiple parameters:
 
 Storing all of these as high-precision floats is what leads to those hefty files.
 
-### Enter SOGS: Reshape, Reorganize, Compress
+## Enter SOGS: Reshape, Reorganize, Compress
 
 Instead of just quantizing individual values or creating simple codebooks for attributes (which are valid but more traditional compression steps), SOGS takes a far more innovative approach, directly inspired by how image compression algorithms work best:
 
@@ -51,7 +53,7 @@ Instead of just quantizing individual values or creating simple codebooks for at
 4. **Leveraging 2D Image Compression:** Once these attribute images are smooth and organized, SOGS applies standard, highly optimized 2D image compression codecs to each one. In PlayCanvas, we have opted to use WebP. This is where the massive compression gains come from – the WebP codec is perfect for compressing smooth, predictable image data. Check out the image set for the church:
     [![SOGS Textures](/img/sogs-textures.jpg)](/img/sogs-textures.jpg)
 
-### The Impact for Splat Developers
+## The Impact for Splat Developers
 
 Integrating SOGS into PlayCanvas is a game-changer for web-based 3DGS:
 
@@ -63,7 +65,7 @@ Integrating SOGS into PlayCanvas is a game-changer for web-based 3DGS:
 
 With SOGS support, PlayCanvas can deliver stunning, performant, and accessible 3D Gaussian Splat-based experiences directly in the browser. This is **huge news** for e-commerce, architectural visualization, education and entertainment industries.
 
-### What's Next
+## What's Next
 
 PlayCanvas Engine support is just the first step. Here's what's coming next:
 
@@ -71,10 +73,10 @@ PlayCanvas Engine support is just the first step. Here's what's coming next:
 * **SuperSplat Support** - Add SOGS as an export format
 * **Performance Optimization** - Now that we can quickly load vast numbers of Gaussians on mobile, we will turn our attention to boosting frame rates
 
-### 👨‍💻 Our Open Source Mission
+## 👨‍💻 Our Open Source Mission
 
 We proudly provide the PlayCanvas Engine as an MIT-licensed open source project. The 3D Gaussian Splat community has made impressive strides over the past 18 months, largely due to open collaboration. Join us in shaping the future by submitting issues, creating pull requests, or simply starring [our GitHub repo](https://github.com/playcanvas/engine)! ⭐
 
-### 👂 Your Feedback Matters
+## 👂 Your Feedback Matters
 
 We hope you approve of this latest update to our open source journey! The SuperSplat community has grown tremendously, and your feedback is invaluable. What features would you love to see next? Share your thoughts on our [Discord](https://discord.com/invite/T3pnhRTTAY) or [ping us on X](https://x.com/playcanvas)!

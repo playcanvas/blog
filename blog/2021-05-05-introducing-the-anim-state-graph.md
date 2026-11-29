@@ -30,7 +30,7 @@ A clip of an early build of this game can be seen below, showcasing the blending
 
 This animation system was entirely developed in the PlayCanvas editor using the anim state graph user interface. The state graph for the main character can be seen below:
 
-![](/img/anim-state-graph.png)
+![The anim state graph for the main character in the PlayCanvas Editor](/img/anim-state-graph.png)
 
 We can’t wait to see what other developers can create with this system!
 

@@ -2,6 +2,8 @@
 authors: will
 slug: playcanvas-review-of-2021
 title: PlayCanvas Review of 2021
+tags:
+  - year-in-review
 ---
 
 Happy New Year to you all!
@@ -62,7 +64,7 @@ You can expect clustered lighting to fully replace the existing lighting system 
 
 PlayCanvas' run-time lightmapper received a major upgrade this year. Previously, it was only able to bake direct light to lightmaps and while this could speed up scene load and render times, direct lighting alone struggles to deliver high quality visuals. Now, it can generate soft shadows and bake ambient occlusion. Check out the [new engine example](https://playcanvas.github.io/#/graphics/lights-baked-ao) that shows off these amazing new capabilities:
 
-[![](/img/soft-shadows.gif)](/img/soft-shadows.gif)
+[![Soft shadows from the upgraded PlayCanvas lightmapper](/img/soft-shadows.gif)](/img/soft-shadows.gif)
 
 Lastly, we implemented cascaded shadows maps that dramatically boosts shadow quality for large-scale environments. It didn't take long for the community to start showcasing the benefits:
 

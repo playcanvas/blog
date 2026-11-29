@@ -2,6 +2,8 @@
 authors: kris
 slug: new-in-playcanvas-editor-joints-parallax-occlusion-and-splat-lod
 title: "New in PlayCanvas Editor: Joints, Parallax Occlusion and Splat LOD"
+description: "PlayCanvas Editor 2.32 adds the Joint component for hinges, sliders and springs, plus parallax occlusion mapping and reworked splat LOD."
+image: /img/social/new-in-playcanvas-editor-joints-parallax-occlusion-and-splat-lod.jpg
 tags:
   - editor
   - physics
@@ -19,7 +21,7 @@ This is also the first of what we intend to make a regular thing. Plenty has shi
 
 <!-- truncate -->
 
-### 🔗 The Joint Component
+## 🔗 The Joint Component
 
 A joint constrains two rigid bodies to each other, or constrains a single rigid body to a fixed point in world space. The component has been in the engine for years; 2.32 is the first release where you can author it entirely in the Editor.
 
@@ -40,7 +42,7 @@ One practical note from building test scenes with it: changing **Type** destroys
 
 Full reference: the [Joint component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/joint/), the [Joints guide](https://developer.playcanvas.com/user-manual/physics/joints/) and the engine's [`JointComponent`](https://api.playcanvas.com/engine/classes/JointComponent.html).
 
-### ⛰️ Parallax Occlusion Mapping
+## ⛰️ Parallax Occlusion Mapping
 
 Materials gain a proper **Parallax** panel. The old single-step height offset is still there, but there is now a ray-marched **Occlusion** mode that makes brickwork, cobbles and panel gaps hold up at grazing angles, where a flat normal map gives the game away.
 
@@ -56,7 +58,7 @@ The panel only enables once a **normal map** is assigned. Inside it:
 
 Worth being clear about what this does and does not do: it is a shading trick. The mesh silhouette and the depth buffer are unchanged, so it will not round off the edge of a flat quad. Details are in the [material inspector docs](https://developer.playcanvas.com/user-manual/editor/assets/inspectors/material/) and the new [Parallax Mapping](https://developer.playcanvas.com/user-manual/graphics/physical-rendering/parallax-mapping/) guide.
 
-### 🌓 Per-Cascade Shadow Control
+## 🌓 Per-Cascade Shadow Control
 
 The render component has a new **Shadow Cascades** field — a four-box mask that selects which directional-light shadow cascades receive this render component. Cascades the light does not have are ignored.
 
@@ -70,7 +72,7 @@ One rough edge we know about: the viewport does not always throw away its cached
 
 See the [render component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/render/) and [`RenderComponent#shadowCascadeMask`](https://api.playcanvas.com/engine/classes/RenderComponent.html#shadowcascademask).
 
-### 📐 Justified Text
+## 📐 Justified Text
 
 A small one, but a long-standing gap. The element component gains **Justify**, which stretches wrapped lines out to both edges by widening the spaces between words. Good for body copy in a panel, a credits screen or anywhere a ragged right edge looks untidy.
 
@@ -78,7 +80,7 @@ A small one, but a long-standing gap. The element component gains **Justify**, w
 
 It only means anything with **Wrap Lines** turned on, and the Editor only shows the checkbox when that is the case and **Auto Width** is off. [Element component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/element/) · [`ElementComponent#justify`](https://api.playcanvas.com/engine/classes/ElementComponent.html#justify)
 
-### 🎯 Reworked Gaussian Splat LOD Controls
+## 🎯 Reworked Gaussian Splat LOD Controls
 
 The gsplat component's LOD fields have been replaced. The old *LOD Base Distance* and *LOD Multiplier* are gone; in their place, **LOD Range Min** and **LOD Range Max** bound the LOD levels used to render the splat, and **LOD Falloff** controls how strongly detail is concentrated near the camera within the global splat budget, with `0` spreading it evenly.
 
@@ -90,7 +92,7 @@ One thing to know before you go looking for a difference: the LOD range only bit
 
 The [gsplat component docs](https://developer.playcanvas.com/user-manual/editor/scenes/components/gsplat/) have been updated for the new fields. Splat footage above and in the release video: Trogir, Croatia by tosolini, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-### 🧩 Also in 2.32
+## 🧩 Also in 2.32
 
 A handful of smaller additions that did not need a section of their own:
 
@@ -103,7 +105,7 @@ A handful of smaller additions that did not need a section of their own:
 
 Everything else is itemised in the **[2.32.0 release notes](https://github.com/playcanvas/editor/releases/tag/v2.32.0)**.
 
-### 💚 Open Source, Top to Bottom
+## 💚 Open Source, Top to Bottom
 
 The Editor frontend and the Engine underneath it are both MIT licensed and developed in the open. If something in this release is broken, missing or just awkward to use, the issue tracker and the pull request queue are the shortest routes to fixing it.
 
@@ -112,6 +114,6 @@ The Editor frontend and the Engine underneath it are both MIT licensed and devel
 
 Just getting started? The [User Manual](https://developer.playcanvas.com/user-manual/editor/) walks through the Editor end to end, and the [Physics documentation](https://developer.playcanvas.com/user-manual/physics/) covers the rigid bodies and collision shapes that every joint sits on top of.
 
-### 👂 Tell Us What You Break
+## 👂 Tell Us What You Break
 
 Joints get interesting once people start pushing them past what they were designed for, so we would like to see what you do with them. If something behaves differently to how you expected, or the thing you actually needed did not make this release, say so — the [Discord](https://discord.gg/RSaMRzg) and the [forum](https://forum.playcanvas.com) are where we are, and we are [on X](https://x.com/playcanvas) too.

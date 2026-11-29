@@ -2,6 +2,8 @@
 authors: dave
 slug: announcing-playcanvas-answers
 title: PlayCanvas Community Part 1 - Announcing PlayCanvas Answers
+tags:
+  - community
 ---
 
 [![PlayCanvas Answers logo](/img/answers_logo.png)](/img/answers_logo.png)

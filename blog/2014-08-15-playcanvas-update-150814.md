@@ -2,6 +2,8 @@
 authors: adam
 slug: playcanvas-update-150814
 title: PlayCanvas Update 15/08/14
+tags:
+  - release-notes
 ---
 
 This week, PlayCanvas traveled far and wide to attend the world's biggest games and graphics conferences.
