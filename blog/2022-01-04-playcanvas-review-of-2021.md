@@ -22,7 +22,7 @@ The Code Editor also received a major upgrade this year when [we switched from C
 
 Animation tooling also received a huge boost in 2021 with the introduction of the [Anim State Graph Editor](https://blog.playcanvas.com/introducing-the-anim-state-graph/).
 
-[![](/img/animation-and-graph.gif)](/img/animation-and-graph.gif)AnimStateGraph Editor
+<video playsInline autoPlay muted loop controls src='/img/animation-and-graph.mp4' width={1200} height={502} style={{maxWidth: '100%', height: 'auto'}} />AnimStateGraph Editor
 
 You now have the ability to author anything from simple animation cycles to advanced locomotion systems. Check out how indie developer Cem Demir is using the new animation system in his forthcoming multiplayer survival game:
 

@@ -24,8 +24,8 @@ Today we’re excited to announce the next major release of our glTF viewer. Thi
 Once a model has been loaded into the viewer on mobile, you’ll be given the option to drop into an augmented reality experience. The mode you get currently differs based on the operating system you’re using.
 
 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
-    <img src="/img/gltf-viewer-mobile-ar-ios.gif" style={{ width: '49%' }} alt="glTF Viewer AR on iOS" />
-    <img src="/img/gltf-viewer-mobile-ar-android.gif" style={{ width: '49%' }} alt="glTF Viewer AR on Android" />
+    <video playsInline autoPlay muted loop controls src='/img/gltf-viewer-mobile-ar-ios.mp4' width={148} height={320} aria-label="glTF Viewer AR on iOS" style={{width: '49%', height: 'auto', marginBottom: 0}} />
+    <video playsInline autoPlay muted loop controls src='/img/gltf-viewer-mobile-ar-android.mp4' width={304} height={540} aria-label="glTF Viewer AR on Android" style={{width: '49%', height: 'auto', marginBottom: 0}} />
 </div>
 _Quick Look mode on iOS (left) and WebXR mode on Android (right)_
 

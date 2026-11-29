@@ -9,7 +9,7 @@ tags:
 
 Today, the PlayCanvas team is excited to announce the release of a brand new browser-based glTF viewer application.
 
-![glTF Viewer](/img/gltf-viewer.gif)
+<video playsInline autoPlay muted loop controls src='/img/gltf-viewer.mp4' width={1406} height={824} aria-label="glTF Viewer" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 

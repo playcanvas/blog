@@ -8,7 +8,7 @@ tags:
 
 [We have just revamped the tutorials page](https://developer.playcanvas.com/tutorials/) to include many more code samples of functionality with PlayCanvas. These include common use cases such as creating an [Orbit Camera around an Object](https://playcanvas.com/project/438243/overview/orbit-camera), [Load Assets with a Progress Bar](https://playcanvas.com/project/436584/overview/load-assets-with-progress-bar) and more.
 
-[![orbit-camera](/img/Orbit-Camera.gif)](/img/Orbit-Camera.gif)
+<video playsInline autoPlay muted loop controls src='/img/Orbit-Camera.mp4' width={800} height={482} aria-label="orbit-camera" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 

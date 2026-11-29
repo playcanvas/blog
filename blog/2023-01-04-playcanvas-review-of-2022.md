@@ -68,11 +68,11 @@ With Google Chrome set to enable WebGPU by default in 2023, we're excited to be 
 
 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
     <div style={{ width: '49%' }}>
-        <img src="/img/webgpu-grabpass.gif" alt="WebGPU Grabpass" />
+        <video playsInline autoPlay muted loop controls src='/img/webgpu-grabpass.mp4' width={448} height={480} aria-label="WebGPU Grabpass" style={{maxWidth: '100%', height: 'auto', marginBottom: 0}} />
         <div style={{ textAlign: 'center' }}>WebGPU Grabpass</div>
     </div>
     <div style={{ width: '49%' }}>
-        <img src="/img/webgpu-clustered-lighting.gif" alt="WebGPU Clustered Lighting" />
+        <video playsInline autoPlay muted loop controls src='/img/webgpu-clustered-lighting.mp4' width={448} height={480} aria-label="WebGPU Clustered Lighting" style={{maxWidth: '100%', height: 'auto', marginBottom: 0}} />
         <div style={{ textAlign: 'center' }}>WebGPU Clustered Lighting</div>
     </div>
 </div>
@@ -85,11 +85,11 @@ But we didn't stop there! We also released Editor support for Clustered Lighting
 
 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
     <div style={{ width: '49%' }}>
-        <img src="/img/space-rocks-clustered-lighting.gif" alt="Space Rocks" />
+        <video playsInline autoPlay muted loop controls src='/img/space-rocks-clustered-lighting.mp4' width={854} height={480} aria-label="Space Rocks" style={{maxWidth: '100%', height: 'auto', marginBottom: 0}} />
         <div style={{ textAlign: 'center' }}>Space Rocks</div>
     </div>
     <div style={{ width: '49%' }}>
-        <img src="/img/pirron-pool.gif" alt="Pool Demo" />
+        <video playsInline autoPlay muted loop controls src='/img/pirron-pool.mp4' width={570} height={320} aria-label="Pool Demo" style={{maxWidth: '100%', height: 'auto', marginBottom: 0}} />
         <div style={{ textAlign: 'center' }}>Pirron Pool</div>
     </div>
 </div>
@@ -101,8 +101,8 @@ But we didn't stop there! We also released Editor support for Clustered Lighting
 The most notable new feature is AR support with WebXR (Android) and USDZ export (iOS). This allows users to view glTF models in AR directly from the browser.
 
 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
-    <img src="/img/gltf-viewer-mobile-ar-ios.gif" style={{ width: '49%' }} alt="glTF Viewer AR on iOS" />
-    <img src="/img/gltf-viewer-mobile-ar-android.gif" style={{ width: '49%' }} alt="glTF Viewer AR on Android" />
+    <video playsInline autoPlay muted loop controls src='/img/gltf-viewer-mobile-ar-ios.mp4' width={148} height={320} aria-label="glTF Viewer AR on iOS" style={{width: '49%', height: 'auto', marginBottom: 0}} />
+    <video playsInline autoPlay muted loop controls src='/img/gltf-viewer-mobile-ar-android.mp4' width={304} height={540} aria-label="glTF Viewer AR on Android" style={{width: '49%', height: 'auto', marginBottom: 0}} />
 </div>
 
 We've also made the UI more streamlined and mobile-friendly, grouping related functionality together for easier use. Rendering has been improved with the 'High Quality Rendering' option, which enables supersampling to smooth out jagged edges along polygons and high resolution reflections for more realistic rendering.
@@ -129,7 +129,7 @@ These include:
 
 [Version Control also got some major features this year](https://github.com/playcanvas/editor/releases/tag/v1.21.30), including the addition of the Item History and Graph View, which make it easier to track changes to your projects. And looking ahead to this year, we're planning to make some of our REST API public, so developers can automate flows for CI and tools.
 
-[![Version Control History](/img/editor-version-control-history.gif)](/img/editor-version-control-history.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-version-control-history.mp4' width={950} height={480} aria-label="Version Control History" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Thank You
 

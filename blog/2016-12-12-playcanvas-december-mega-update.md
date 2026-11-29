@@ -12,13 +12,13 @@ Time for another dev update, WebGL lovers! We've deployed a ton of new features,
 
 A Camera Preview is now shown in the top left corner of Viewport when an entity with a camera component is selected.
 
-[![Camera Preview](/img/editor-camera-preview.gif)](/img/editor-camera-preview.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-camera-preview.mp4' width={640} height={480} aria-label="Camera Preview" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Interactive Asset Previews
 
 New Material, Model and Cubemap Previews are now available in the Inspector. They are interactive and clickable.
 
-[![Material Preview](/img/editor-material-preview.gif)](/img/editor-material-preview.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-material-preview.mp4' width={314} height={346} aria-label="Material Preview" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Antialiasing Control
 

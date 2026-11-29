@@ -13,7 +13,7 @@ The PlayCanvas team is super excited to announce the Editor support of glTF GLB 
 
 This gives developers an **order of magnitude reduction in load times** compared to the JSON format while keeping similar gzipped download size.
 
-![JSON vs GLB](/img/json-vs-glb.gif)
+<video playsInline autoPlay muted loop controls src='/img/json-vs-glb.mp4' width={960} height={540} aria-label="JSON vs GLB" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 

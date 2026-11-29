@@ -24,7 +24,7 @@ We've had a few requests for SHIFT-select of entities and also multi-selection r
 
 More and more of you are making 2D games or games that are played out in a 2D arena. As a result, we've overhauled the Editor's orthographic cameras to be far more useable. Camera controls are more intuitive and the gizmos now work as expected.
 
-[![Orthographic Camera](/img/editor-orthographic-camera.gif)](/img/editor-orthographic-camera.gif)
+<video playsInline autoPlay muted loop controls src='/img/editor-orthographic-camera.mp4' width={652} height={388} aria-label="Orthographic Camera" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Miscellaneous Improvements
 

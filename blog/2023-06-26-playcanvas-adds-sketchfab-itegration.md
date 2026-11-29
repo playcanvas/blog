@@ -33,13 +33,13 @@ Earlier this month, we [announced](https://blog.playcanvas.com/announcing-the-ne
 
 To access the Sketchfab library, simply hit the Asset Store button on the Asset Panel header and select the SKETCHFAB filter on the left.
 
-[![Open Sketchfab](/img/asset-store-sketchfab-open.gif)](/img/asset-store-sketchfab-open.gif)
+<video playsInline autoPlay muted loop controls src='/img/asset-store-sketchfab-open.mp4' width={2744} height={1512} aria-label="Open Sketchfab" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Authorizing PlayCanvas to Access Sketchfab
 
 If you want to import models from Sketchfab into PlayCanvas, you first need to create a Sketchfab account. Then, the first time you try to import a Sketchfab model in the Asset Store, you will be asked to authorize PlayCanvas to access your Sketchfab account.
 
-[![Authorize Sketchfab](/img/asset-store-sketchfab-authorize.gif)](/img/asset-store-sketchfab-authorize.gif)
+<video playsInline autoPlay muted loop controls src='/img/asset-store-sketchfab-authorize.mp4' width={1960} height={1080} aria-label="Authorize Sketchfab" style={{maxWidth: '100%', height: 'auto'}} />
 
 It's so quick and easy!
 
@@ -47,7 +47,7 @@ It's so quick and easy!
 
 Sketchfab assets are all tagged with a license and an author. When you import Sketchfab content into your PlayCanvas projects, it's important that we preserve this information. Now, when you click on any imported asset, you'll see we've added links to license and author information in the Inspector panel.
 
-[![Sketchfab Licenses](/img/asset-store-sketchfab-license.gif)](/img/asset-store-sketchfab-license.gif)
+<video playsInline autoPlay muted loop controls src='/img/asset-store-sketchfab-license.mp4' width={1960} height={1080} aria-label="Sketchfab Licenses" style={{maxWidth: '100%', height: 'auto'}} />
 
 This ensures that the author's licensing wishes are respected and that they recieve credit for their work.
 

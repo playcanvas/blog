@@ -9,7 +9,7 @@ tags:
 
 Building user interfaces in graphical applications provides a unique challenge. Today we're pleased to launch two new components to help you build user interfaces inside your WebGL application.
 
-![Sample Game UI](/img/sample-game-ui.gif)
+<video playsInline autoPlay muted loop controls src='/img/sample-game-ui.mp4' width={640} height={320} aria-label="Sample Game UI" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 

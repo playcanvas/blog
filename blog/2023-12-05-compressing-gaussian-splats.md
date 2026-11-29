@@ -31,7 +31,7 @@ Gaussian Splat Scenes are not made up of polygons and textures. Instead, they ar
 
 Below you can see a single brown splat selected. The splat bounding box shows its orientation and size:
 
-![Splat Example](/img/splat-example.gif)
+<video playsInline autoPlay muted loop controls src='/img/splat-example.mp4' width={900} height={600} aria-label="Splat Example" style={{maxWidth: '100%', height: 'auto'}} />
 
 The gaussian part of the name comes from the shape of splat itself: the splat opacity has a gaussian falloff from its center to its edge.
 
@@ -39,11 +39,11 @@ The gaussian part of the name comes from the shape of splat itself: the splat op
 
 The PlayCanvas team has been adding support to the engine for loading and rendering Gaussian Splat PLY files:
 
-[![Engine Example](/img/gaussian-splat-example.gif)](https://playcanvas.com/examples#/gaussian-splatting/multi-splat)
+<a href="https://playcanvas.com/examples#/gaussian-splatting/multi-splat"><video playsInline autoPlay muted loop src='/img/gaussian-splat-example.mp4' width={800} height={676} aria-label="Engine Example" style={{maxWidth: '100%', height: 'auto'}} /></a>
 
 Since the resulting files are often messy and require cleaning, we released [SuperSplat](https://superspl.at/editor), a tool for cleaning and processing gaussian splat PLY files:
 
-[![SuperSplat Example](/img/super-splat-example.gif)](https://superspl.at/editor?load=https://code.playcanvas.com/viewer/guitar-cleaned.ply)
+<a href="https://superspl.at/editor?load=https://code.playcanvas.com/viewer/guitar-cleaned.ply"><video playsInline autoPlay muted loop src='/img/super-splat-example.mp4' width={800} height={676} aria-label="SuperSplat Example" style={{maxWidth: '100%', height: 'auto'}} /></a>
 
 ### PLY Format
 

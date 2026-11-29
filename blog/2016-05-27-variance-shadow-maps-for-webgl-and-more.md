@@ -32,7 +32,7 @@ VSM is still work in progress so expect more updates to land in the engine in th
 
 We've completely rewritten the controls for the Editor camera in the 3D view. It should be far more intuitive now and also enable you to be more productive. For example, we have changed the behavior of dollying the camera to be based on what the mouse cursor is pointing at. This makes it feel much more similar to Google Maps:
 
-[![zoom](/img/zoom.gif)](/img/zoom.gif)
+<video playsInline autoPlay muted loop controls src='/img/zoom.mp4' width={762} height={488} aria-label="zoom" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Easy Asset Inspection in Dev Tools
 

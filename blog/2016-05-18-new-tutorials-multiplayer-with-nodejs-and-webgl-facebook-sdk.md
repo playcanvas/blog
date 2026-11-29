@@ -14,7 +14,7 @@ We've added two new tutorials to our developer site this week.
 
 **How to create a real time multiplayer game with Node.js and PlayCanvas** - [READ MORE](https://developer.playcanvas.com/tutorials/real-time-multiplayer/)
 
-![Real ti](/img/multiplayer.gif)
+<video playsInline autoPlay muted loop controls src='/img/multiplayer.mp4' width={792} height={470} aria-label="Real ti" style={{maxWidth: '100%', height: 'auto'}} />
 
 **How to use the Facebook SDK in your WebGL application** - [READ MORE](https://developer.playcanvas.com/tutorials/facebook-api/)
 

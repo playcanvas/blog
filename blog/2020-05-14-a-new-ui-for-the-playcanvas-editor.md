@@ -35,7 +35,7 @@ We've slowly been phasing in the new front-end over the last several months, fir
 
 To the end user, the most obvious change is the addition of the Asset Panel's Details View. As an alternative to thumbnails, you can now see a linear list of assets and even sort them on size and type.
 
-![](/img/detailsview.gif)
+<video playsInline autoPlay muted loop controls src='/img/detailsview.mp4' width={1106} height={392} style={{maxWidth: '100%', height: 'auto'}} />
 
 We expect that this will rapidly become the default view for most PlayCanvas developers. No more mouse hovering to read long filenames!
 

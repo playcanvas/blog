@@ -46,7 +46,7 @@ With those three key pieces in mind, let's start thinking about how we can impro
 
 It's not very interesting right now:
 
-![Basic Shooting](/img/Space-Rocks-image9.gif)
+<video playsInline autoPlay muted loop controls src='/img/Space-Rocks-image9.mp4' width={1140} height={656} aria-label="Basic Shooting" style={{maxWidth: '100%', height: 'auto'}} />
 
 If we want to change that, there's a few key things we can do. We can increase the fire rate through a script that allows us to easily control by decreasing the fire cooldown.
 
@@ -86,7 +86,7 @@ Gun.prototype.applySpreadOn = function (bullet) {
 
 A simple but impactful change! Here's how it looks with values I put in for some fun:
 
-![Shooting Spread Effect](/img/Space-Rocks-image7.gif)
+<video playsInline autoPlay muted loop controls src='/img/Space-Rocks-image7.mp4' width={1140} height={656} aria-label="Shooting Spread Effect" style={{maxWidth: '100%', height: 'auto'}} />
 
 I highly encourage you to play with these values to see what's fun for you!
 

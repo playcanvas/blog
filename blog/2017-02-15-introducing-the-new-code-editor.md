@@ -21,7 +21,7 @@ The most obvious difference is now we let you browse all your text files in the 
 
 ## Goto Anything
 
-![Editor Goto File](/img/code-editor-goto-file.gif)
+<video playsInline autoPlay muted loop controls src='/img/code-editor-goto-file.mp4' width={640} height={372} aria-label="Editor Goto File" style={{maxWidth: '100%', height: 'auto'}} />
 
 Goto Anything (Ctrl/Cmd+P) is the power users dream option. Jump to any text file in your project with a few keystrokes.
 
@@ -31,7 +31,7 @@ We've had a complete overhaul of the keyboard shortcuts. All your standard tex
 
 ## Better find & replace
 
-![Editor Find](/img/code-editor-find.gif)
+<video playsInline autoPlay muted loop controls src='/img/code-editor-find.mp4' width={640} height={372} aria-label="Editor Find" style={{maxWidth: '100%', height: 'auto'}} />
 
 We've beefed up the find and replace with a new interface and easy to use extras like case-sensitive and regular expressions.
 

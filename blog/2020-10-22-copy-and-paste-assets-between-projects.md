@@ -11,7 +11,7 @@ PlayCanvas has a pretty cool (but not widely known about) feature that allows yo
 
 Many of you have requested the ability to do the same with assets. Well, we listened - and now you can! 🚀
 
-![](/img/Kapture-2020-10-14-at-16.39.37-1.gif)
+<video playsInline autoPlay muted loop controls src='/img/Kapture-2020-10-14-at-16.39.37-1.mp4' width={960} height={464} style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 

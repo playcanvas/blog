@@ -67,7 +67,7 @@ The introduction of the new project file format has also prompted us to reorgani
 
 With the ability to publish splats to the web, [superspl.at](https://superspl.at) has become a great place to explore the work of the Gaussian Splat community. Browse or search digitized reality from creators around the world.
 
-![Community Scroll](/img/supersplat2-community-scroll.gif)
+<video playsInline autoPlay muted loop controls src='/img/supersplat2-community-scroll.mp4' width={804} height={480} aria-label="Community Scroll" style={{maxWidth: '100%', height: 'auto'}} />
 
 #### View Splats in Immersive AR and VR
 

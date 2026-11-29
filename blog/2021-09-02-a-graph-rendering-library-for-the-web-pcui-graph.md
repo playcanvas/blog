@@ -8,7 +8,7 @@ tags:
 
 Today, we are excited to announce a new open source library: [PCUI Graph](https://github.com/playcanvas/pcui-graph). It’s a graph rendering framework for the browser which can be used to build and view various types of node-based graphs.
 
-[![A Simple Graph](/img/simple-graph.gif)](/img/simple-graph.gif)  
+<video playsInline autoPlay muted loop controls src='/img/simple-graph.mp4' width={1280} height={720} aria-label="A Simple Graph" style={{maxWidth: '100%', height: 'auto'}} />  
 _PCUI Graph in action_
 
 <!-- truncate -->
