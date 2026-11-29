@@ -2,6 +2,8 @@
 authors: dave
 slug: changes-for-18th-november
 title: Changes for 18th November
+tags:
+  - release-notes
 ---
 
 A summary of the last few week's changes.

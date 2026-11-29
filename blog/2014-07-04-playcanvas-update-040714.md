@@ -2,6 +2,8 @@
 authors: christy
 slug: playcanvas-update-040714
 title: PlayCanvas Update 04/07/14
+tags:
+  - release-notes
 ---
 
 There has been plenty going on at HQ since our last update and it is all making game development on our engine that little bit easier. Here’s a run down of engine optimizations, new features and what happened behind the scenes at [PlayCanvas](https://playcanvas.com/) this week.

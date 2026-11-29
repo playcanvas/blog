@@ -2,6 +2,9 @@
 authors: dave
 slug: developer-playcanvas-com-is-open-source
 title: developer.playcanvas.com is open source
+tags:
+  - documentation
+  - open-source
 ---
 
 [![os-all-the-things](/img/os-all-the-things.jpg)](/img/os-all-the-things.jpg)

@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-with-playjam-2
 title: PLAYHACK with PlayJam
+tags:
+  - playhack
 ---
 
 [![PLAYHACK_clear](/img/PLAYHACK_clear.png)](/img/PLAYHACK_clear.png)

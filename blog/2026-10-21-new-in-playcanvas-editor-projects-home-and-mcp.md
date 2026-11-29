@@ -2,6 +2,8 @@
 authors: kris
 slug: new-in-playcanvas-editor-projects-home-and-mcp
 title: "New in PlayCanvas Editor: A New Projects Home, and Projects over MCP"
+description: "PlayCanvas Editor 2.35 turns playcanvas.com/editor into a projects home, where you manage projects and AI agents can connect over MCP."
+image: /img/social/new-in-playcanvas-editor-projects-home-and-mcp.jpg
 tags:
   - editor
   - projects
@@ -17,7 +19,7 @@ The same page is also where an AI agent can now connect over MCP, before any pro
 
 <!-- truncate -->
 
-### 🏠 A New Projects Home
+## 🏠 A New Projects Home
 
 The projects page used to be an overlay inside the Editor. In 2.35 it is a standalone page that loads none of the Editor itself, so it opens fast: the bundle behind it went from 3.5 MB to 0.55 MB.
 
@@ -49,7 +51,7 @@ Organizations, which you used to manage on playcanvas.com, are in the sidebar to
 
 A few things moved as a result, in case you go looking for them. The viewport's Home button opens the projects tab, and the old overlay's extras (the return-to-editor banner, `is:open`, Esc back to the scene) are gone with it. The [Project Dashboard docs](https://developer.playcanvas.com/user-manual/editor/projects/dashboard/) walk through all of it.
 
-### 🤖 Projects over MCP
+## 🤖 Projects over MCP
 
 The Editor's [MCP server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) lets an AI agent drive the Editor, and until now it needed a project open in a tab to connect to. 2.35 adds an **MCP server** button to the projects home, next to your account, so the agent can connect before you've opened anything.
 
@@ -61,7 +63,7 @@ That's the clip above, with a real Claude Code session on the right. It lists my
 
 **Note:** the project tools need a release of the [Editor MCP server](https://github.com/playcanvas/editor-mcp-server) that includes them. At the time of writing that release hasn't been published yet (npm's latest, 0.7.1, predates them), so check the server's releases before trying this.
 
-### 🧩 Also since 2.34
+## 🧩 Also since 2.34
 
 Smaller changes that didn't need a section of their own:
 
@@ -74,7 +76,7 @@ Smaller changes that didn't need a section of their own:
 
 Everything else is itemised in the **[2.35.0 release notes](https://github.com/playcanvas/editor/releases/tag/v2.35.0)**.
 
-### 💚 Open Source, Top to Bottom
+## 💚 Open Source, Top to Bottom
 
 The Editor frontend, the Engine underneath it and the MCP server that lets agents drive it are all MIT licensed and developed in the open. If something in this release is broken, missing or just awkward to use, the issue trackers and the pull request queues are the shortest routes to fixing it.
 
@@ -84,7 +86,7 @@ The Editor frontend, the Engine underneath it and the MCP server that lets agent
 
 Just getting started? The [User Manual](https://developer.playcanvas.com/user-manual/editor/) walks through the Editor end to end, and the [Projects documentation](https://developer.playcanvas.com/user-manual/editor/projects/) covers everything the new home does.
 
-### 👂 Tell Us What You Find
+## 👂 Tell Us What You Find
 
 The projects home replaces a page that a lot of you open every day, so if something you relied on isn't where you expect it, or the thing you actually needed did not make this release, tell us. The [Discord](https://discord.gg/RSaMRzg) and the [forum](https://forum.playcanvas.com) are where we are, and we are [on X](https://x.com/playcanvas) too.
 

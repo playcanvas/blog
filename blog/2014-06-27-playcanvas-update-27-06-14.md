@@ -2,6 +2,8 @@
 authors: christy
 slug: playcanvas-update-27-06-14
 title: PlayCanvas Update 27/06/14
+tags:
+  - release-notes
 ---
 
 No one ever called us inactive, we've had a busy week and we want to tell you all about it. Here’s a run down on improvements to the engine and what happened behind the scenes at [PlayCanvas](https://playcanvas.com/) this week.

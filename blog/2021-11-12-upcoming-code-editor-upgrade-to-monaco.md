@@ -8,7 +8,7 @@ tags:
 
 We are nearing completion on transitioning our Code Editor from CodeMirror to [Monaco](https://github.com/Microsoft/monaco-editor), the powerhouse behind the immensely popular Visual Studio Code.
 
-[![](/img/code-editor-monaco.png)](/img/code-editor-monaco.png)
+[![The PlayCanvas Code Editor powered by Monaco](/img/code-editor-monaco.png)](/img/code-editor-monaco.png)
 _Look familiar? 👀_
 
 <!-- truncate -->
@@ -19,7 +19,7 @@ This upgrade will provide developers with:
 - Enhanced editing features through the command palette.
 - Advanced mouse-driven functionalities, such as Cmd/Ctrl + Click to jump to definition, hover for documentation, and a context menu.
 
-[![](/img/playcanvas-monaco-code-editor-1.gif)](/img/playcanvas-monaco-code-editor-1.gif)
+[![The Monaco-based PlayCanvas Code Editor in action](/img/playcanvas-monaco-code-editor-1.gif)](/img/playcanvas-monaco-code-editor-1.gif)
 
 There will be a few minor differences, including:
 

@@ -2,6 +2,9 @@
 authors: christy
 slug: playcanvas-in-ludum-dare-31
 title: PLAYCANVAS in LUDUM DARE 31
+tags:
+  - ludum-dare
+  - event
 ---
 
 **Ludum Dare 31 has come and gone, but many great projects featured PlayCanvas over the course of the weekend. Here's your round up for our involvement in one of the most popular Game Jams in the world.**

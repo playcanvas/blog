@@ -2,6 +2,8 @@
 authors: kris
 slug: new-playcanvas-visual-studio-code-extension
 title: "New PlayCanvas Visual Studio Extension"
+description: "The new PlayCanvas VS Code extension lets you edit the scripts and text assets of your PlayCanvas Editor projects in Visual Studio Code in real time."
+image: /img/social/new-playcanvas-visual-studio-code-extension.jpg
 tags:
   - editor
   - vscode
@@ -22,7 +24,7 @@ The PlayCanvas VS Code Extension is [open-sourced under an MIT license on GitHub
 
 ---
 
-### 🚀 Overview
+## 🚀 Overview
 
 This release represents a major step forward from the previous version of the PlayCanvas VS Code Extension — bringing **deeper integration, improved collaboration, and stronger developer tooling**.
 
@@ -37,7 +39,7 @@ These upgrades make the extension faster, smarter, and better aligned with moder
 
 ---
 
-### 🧰 Getting Started
+## 🧰 Getting Started
 
 1. [Install the extension](https://marketplace.visualstudio.com/items?itemName=playcanvas.playcanvas) from the VS Code Marketplace.  
 2. Sign in with your PlayCanvas account when prompted.  
@@ -51,7 +53,7 @@ These upgrades make the extension faster, smarter, and better aligned with moder
 
 ---
 
-### 🛠️ Contribute
+## 🛠️ Contribute
 
 We welcome contributions from the community!
 To set up your local development environment, check out the [README](https://github.com/playcanvas/vscode-extension/blob/main/README.md) for more information.
@@ -67,7 +69,7 @@ Be part of shaping the PlayCanvas VS Code Extension’s future — share feedbac
 
 ---
 
-### 💬 Join the Community
+## 💬 Join the Community
 
 We’re incredibly excited about this new phase for the PlayCanvas ecosystem, and your feedback plays a vital role in shaping its future. Whether you’re contributing code, sharing ideas, or showcasing your projects, we’d love to hear from you.
 

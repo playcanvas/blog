@@ -2,6 +2,8 @@
 authors: christy
 slug: playhack-make-a-game-get-featured
 title: PLAYHACK - Make a game, get featured
+tags:
+  - playhack
 ---
 
 [![PLAYHACK](/img/PLAYHACK_clear.png)](/img/PLAYHACK_clear.png)

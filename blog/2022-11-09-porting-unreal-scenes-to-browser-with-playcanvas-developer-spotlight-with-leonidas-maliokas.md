@@ -41,9 +41,9 @@ We offer Uranus Tools for PlayCanvas, a collection of plug and play scripts to s
 
 We are also working on [Aritelia](https://aritelia.io), a procedurally generated open world social MMO in PlayCanvas. This is still in development but you can already give it a try with the pre-alpha tech demonstration that was released last year.
 
-[![](/img/Leonidas-Developer-Spotlight-5.jpg)](/img/Leonidas-Developer-Spotlight-5.jpg)
+[![Islands rendered in PlayCanvas](/img/Leonidas-Developer-Spotlight-5.jpg)](/img/Leonidas-Developer-Spotlight-5.jpg)
 
-[![](/img/Leonidas-Developer-Spotlight-1.jpg)](/img/Leonidas-Developer-Spotlight-1.jpg)
+[![An art gallery interior rendered in PlayCanvas](/img/Leonidas-Developer-Spotlight-1.jpg)](/img/Leonidas-Developer-Spotlight-1.jpg)
 
 ### Why did you choose PlayCanvas?
 
@@ -61,7 +61,7 @@ The good news was that even before the PlayCanvas Editor API was officially rele
 
 Other developers and companies became interested in our extensions and we started offering them in our company’s asset store.
 
-[![](/img/Leonidas-Developer-Spotlight-2.jpg)](/img/Leonidas-Developer-Spotlight-2.jpg)
+[![A terrain scene in the PlayCanvas Editor](/img/Leonidas-Developer-Spotlight-2.jpg)](/img/Leonidas-Developer-Spotlight-2.jpg)
 
 ### How is building an HTML5 game/experience different from a native game/experience?
 
@@ -101,9 +101,9 @@ There are so many opportunities around HTML5 and I see a very positive future fo
 
 Thank you for this opportunity to showcase our work!
 
-[![](/img/Leonidas-Developer-Spotlight-3.jpg)](/img/Leonidas-Developer-Spotlight-3.jpg)
+[![A supermarket exterior rendered in PlayCanvas](/img/Leonidas-Developer-Spotlight-3.jpg)](/img/Leonidas-Developer-Spotlight-3.jpg)
 
-[![](/img/Leonidas-Developer-Spotlight-6.jpg)](/img/Leonidas-Developer-Spotlight-6.jpg)
+[![An outdoor swimming pool rendered in PlayCanvas](/img/Leonidas-Developer-Spotlight-6.jpg)](/img/Leonidas-Developer-Spotlight-6.jpg)
 
 Useful links:
 

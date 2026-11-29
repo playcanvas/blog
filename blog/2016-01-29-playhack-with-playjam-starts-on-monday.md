@@ -2,6 +2,8 @@
 authors: dave
 slug: playhack-with-playjam-starts-on-monday
 title: PLAYHACK with PlayJam starts on Monday
+tags:
+  - playhack
 ---
 
 ![PLAYHACK_clear](/img/PLAYHACK_clear.png)

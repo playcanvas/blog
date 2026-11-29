@@ -2,6 +2,9 @@
 authors: steven
 slug: important-information-about-safari-15
 title: Important Information about macOS Safari 15
+tags:
+  - apple
+  - webgl
 ---
 
 We have been made aware of a critical issue regarding WebGL content and the release of macOS Safari 15 earlier this week where previously published content could fail to load.

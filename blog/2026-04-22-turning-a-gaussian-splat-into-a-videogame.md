@@ -3,10 +3,10 @@ authors: iakov
 slug: turning-a-gaussian-splat-into-a-videogame
 title: "Turning a Gaussian Splat Into a Videogame"
 description: "How I turned a photogrammetric 3D Gaussian Splat scene into a playable browser FPS - with collision, pre-baked lighting, navmesh-driven NPCs and behavior-tree AI, all in PlayCanvas."
+image: /img/social/turning-a-gaussian-splat-into-a-videogame.jpg
 tags:
   - gaussian-splats
   - supersplat
-  - playcanvas
   - tutorial
 ---
 

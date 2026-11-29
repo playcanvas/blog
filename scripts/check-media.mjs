@@ -12,9 +12,9 @@
  *
  * Media used only by posts dated `RULES_SINCE` or later, which older posts
  * don't share, must also follow the naming, format, size and audio rules
- * below, and those posts must give images alt text, label their videos and
- * mute and inline any that autoplay. Older posts and their media are
- * grandfathered.
+ * below, with social cards as 1200x630 JPEGs at `static/img/social/<slug>.jpg`,
+ * and those posts must give images alt text, label their videos and mute and
+ * inline any that autoplay. Older posts and their media are grandfathered.
  *
  * Usage: node scripts/check-media.mjs
  */
@@ -24,8 +24,11 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {imageSize} from 'image-size';
 
-/** Posts dated on or after this follow the rules for new media. */
-const RULES_SINCE = '2026-11-29';
+/**
+ * Posts dated on or after this follow the rules for new media. It matches
+ * REQUIRED_FROM in check-front-matter.mjs, so new posts have one start date.
+ */
+const RULES_SINCE = '2026-12-01';
 
 const KiB = 1024;
 const MiB = 1024 * KiB;
@@ -38,6 +41,10 @@ const MAX_VIDEO_BYTES = 5 * MiB;
 const MAX_POST_BYTES = 15 * MiB;
 /** Longest edge, in pixels, of a new raster image or video. */
 const MAX_EDGE = 1920;
+
+/** Social cards live in static/img/social/<slug>.jpg; nothing else nests. */
+const SOCIAL_DIR = 'social/';
+const SOCIAL_CARD = {width: 1200, height: 630};
 
 /** File types new posts may add. */
 const IMAGE_TYPES = new Set(['.jpg', '.png', '.webp', '.svg']);
@@ -271,14 +278,22 @@ const usage = new Map(mediaFiles.map((name) => [name, {posts: new Set(), legacy:
 
 /** @type {{file: string, date: string|null, text: string}[]} */
 const sources = [];
+/** Each post's slug: its front matter `slug`, or its file name without the date. */
+const slugOf = new Map();
 for (const file of walk(blogDir)) {
   const rel = path.relative(blogDir, file);
   if (MEDIA_EXTENSIONS.test(file)) {
     report(file, 'media belongs in static/img/, referenced as /img/<file>');
   } else if (/\.(?:mdx?|ya?ml)$/.test(file)) {
     // Posts are blog/YYYY-MM-DD-slug.md or blog/YYYY-MM-DD-slug/index.md.
-    const date = rel.match(/^(\d{4}-\d{2}-\d{2})-/)?.[1] ?? null;
-    sources.push({file, date, text: fs.readFileSync(file, 'utf8')});
+    const [, date = null, nameSlug] = rel.match(/^(\d{4}-\d{2}-\d{2})-([^\\/]+?)(?:\.mdx?)?(?:[\\/]|$)/) ?? [];
+    const text = fs.readFileSync(file, 'utf8');
+    const frontMatter = text.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+    const slug = frontMatter.match(/^slug:\s*['"]?([^'"\s]+)/m)?.[1] ?? nameSlug;
+    if (date) {
+      slugOf.set(file, slug);
+    }
+    sources.push({file, date, text});
   }
 }
 for (const file of [path.join(root, 'docusaurus.config.js'), ...walk(path.join(root, 'src'))]) {
@@ -380,8 +395,24 @@ for (const [name, use] of usage) {
     postBytes.set(post, (postBytes.get(post) ?? 0) + size);
   }
 
-  if (name.includes('/')) {
-    report(file, 'keep media directly in static/img/, not in subfolders');
+  const socialCard = name.startsWith(SOCIAL_DIR) && !name.slice(SOCIAL_DIR.length).includes('/');
+  if (name.includes('/') && !socialCard) {
+    report(file, `keep media directly in static/img/ (only social cards go in static/img/${SOCIAL_DIR})`);
+  }
+  if (socialCard) {
+    let dimensions;
+    try {
+      dimensions = imageSize(fs.readFileSync(file));
+    } catch {
+      // Reported below with the other unreadable images.
+    }
+    if (ext !== '.jpg' || dimensions?.width !== SOCIAL_CARD.width || dimensions?.height !== SOCIAL_CARD.height) {
+      report(file, `social cards must be ${SOCIAL_CARD.width}x${SOCIAL_CARD.height} JPEGs`);
+    }
+    const slugs = [...use.posts].map((post) => slugOf.get(post));
+    if (!slugs.includes(stem)) {
+      report(file, `name the social card after its post's slug: /img/${SOCIAL_DIR}${slugs[0]}.jpg`);
+    }
   }
   if (!IMAGE_TYPES.has(ext) && !VIDEO_TYPES.has(ext)) {
     const hint = ext.toLowerCase() === '.gif' ? ': convert animations to MP4' :

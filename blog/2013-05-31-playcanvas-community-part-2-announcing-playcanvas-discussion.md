@@ -2,6 +2,8 @@
 authors: dave
 slug: playcanvas-community-part-2-announcing-playcanvas-discussion
 title: PlayCanvas Community Part 2 - Announcing PlayCanvas Discussion
+tags:
+  - community
 ---
 
 In [Part 1](https://blog.playcanvas.com/announcing-playcanvas-answers/) we introduced PlayCanvas Answers, our Q&A site for getting technical help from the PlayCanvas community.

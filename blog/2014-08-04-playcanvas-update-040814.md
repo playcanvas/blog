@@ -2,6 +2,8 @@
 authors: adam
 slug: playcanvas-update-040814
 title: PlayCanvas Update 04/08/14
+tags:
+  - release-notes
 ---
 
 This week, we've improved your Dashboard, Projects and Profile pages and now have a full introductory video series to make PlayCanvas more accessible than ever.

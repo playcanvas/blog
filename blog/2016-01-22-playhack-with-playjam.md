@@ -4,6 +4,7 @@ slug: playhack-with-playjam
 title: PLAYHACK with Playjam
 tags:
   - partnership
+  - playhack
 ---
 
 [![PLAYHACK_clear](/img/PLAYHACK_clear.png)](/img/PLAYHACK_clear.png)

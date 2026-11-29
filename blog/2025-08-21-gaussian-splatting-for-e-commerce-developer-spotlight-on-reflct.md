@@ -2,6 +2,8 @@
 authors: will
 slug: gaussian-splatting-for-e-commerce-developer-spotlight-on-reflct
 title: "Gaussian Splatting for E-Commerce - Developer Spotlight on Reflct"
+description: "Reflct uses 3D Gaussian splatting and PlayCanvas to bring photorealistic 3D to e-commerce. The team explains how they made it work on every device."
+image: /img/social/gaussian-splatting-for-e-commerce-developer-spotlight-on-reflct.jpg
 tags:
   - gaussian-splats
   - spotlight

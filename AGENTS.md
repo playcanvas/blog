@@ -12,8 +12,8 @@ Official PlayCanvas blog built with Docusaurus 3.
 
 ```text
 blog/       # Blog posts (YYYY-MM-DD-slug.md format)
-static/img/ # Images and videos for posts (flat, no subfolders)
-scripts/    # Media and build size checks run by CI
+static/img/ # Images and videos for posts (flat, except social/ for social cards)
+scripts/    # Build steps and the lint and size checks CI runs
 ```
 
 ## Writing Style
@@ -24,7 +24,7 @@ scripts/    # Media and build size checks run by CI
 
 ## Media
 
-Every image and video a post uses lives directly in `static/img/` and is referenced as `/img/<file>`. `npm run lint` runs `scripts/check-media.mjs`, and CI runs it on every pull request. It checks all media for missing, unused, duplicate and non-streaming files. The naming, format, size and markup rules apply to media used only by posts dated 2026-11-29 or later, so older posts are grandfathered. If you change a limit, change it in the script and here.
+Every image and video a post uses lives directly in `static/img/` and is referenced as `/img/<file>`. The one exception is social cards, which go in `static/img/social/`. `npm run lint` runs `scripts/check-media.mjs`, and CI runs it on every pull request. It checks all media for missing, unused, duplicate and non-streaming files. The naming, format, size and markup rules apply to media used only by posts dated 2026-12-01 or later, so older posts are grandfathered. That's the same date from which `scripts/check-front-matter.mjs` requires a `description` and social card. If you change a limit, change it in the script and here.
 
 ### Size Budget
 
@@ -48,7 +48,7 @@ GitHub Pages won't publish a site over 1 GB and the build is already close to th
 - No GIFs and no animated PNG or WebP: anything that moves is an MP4
 - At most 1920 px on the longest edge and 500 KiB. Posts render far narrower than that, so 1920 px still looks sharp on high-DPI screens
 - Give every image alt text that says what it shows: `![The redesigned SuperSplat home page](/img/supersplat-home-page.webp)`. Use `<img>` (with `alt`) only when you need to size or center an image
-- Make the social card (`image:` in the front matter) a 1200×630 JPEG, which every social network accepts
+- Give every post a social card (`image:` in the front matter): a 1200×630 JPEG, which every social network accepts, at `/img/social/<slug>.jpg`
 - Don't hotlink images or videos from other sites, which move or vanish: copy them into `static/img/`
 
 This turns a screenshot into a compliant WebP:

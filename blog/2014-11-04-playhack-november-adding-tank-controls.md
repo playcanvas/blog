@@ -2,6 +2,9 @@
 authors: dave
 slug: playhack-november-adding-tank-controls
 title: PLAYHACK November - Adding Tank Controls
+tags:
+  - playhack
+  - tutorial
 ---
 
 [![PLAYHACK_clear](/img/PLAYHACK_clear.png)](/img/PLAYHACK_clear.png)
@@ -73,7 +76,7 @@ pc.script.create('tankcontrols', function (context) {
 
 This script is attached to the **Tank** entity. It's pretty self-explanatory. Each frame, `update()` is called. This function checks to see if the any of the arrow keys on the keyboard have been pressed. If they have a force or torque is applied to the rigidbody attached to the entity.
 
-[Here is the Pack](https://playcanvas.com/dave/playhack-nov/designer/bootstrap?e=d3e2d116-641c-11e4-9aee-12313b0a5ec6&repository=true) with this already set up for you to try. Run the pack and use the arrow keys to control the tank.
+We set up a Pack with this already in place for you to try. Run the pack and use the arrow keys to control the tank.
 
 ### PLAYHACK
 

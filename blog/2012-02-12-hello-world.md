@@ -2,6 +2,8 @@
 authors: will
 slug: hello-world
 title: Hello World
+tags:
+  - news
 ---
 
 Welcome to the PlayCanvas blog (and the new look website!).

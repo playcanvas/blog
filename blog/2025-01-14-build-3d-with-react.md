@@ -2,6 +2,8 @@
 authors: mark
 slug: declarative-3d-with-playcanvas-react
 title: "Declarative 3D with React"
+description: "PlayCanvas React is a new declarative way to build 3D with React, with assets, physics, Gaussian splats and audio all driven by React state."
+image: /img/social/declarative-3d-with-playcanvas-react.jpg
 tags:
   - engine
   - react
@@ -24,7 +26,7 @@ Check out the [CodeSandbox](https://codesandbox.io/p/sandbox/playcanvas-react-mx
 
 <!-- truncate -->
 
-### What does this look like?
+## What does this look like?
 
 With **@playcanvas/react** you create a scene using entities and components, just like you would in the PlayCanvas Editor or Engine. Entities have position, rotation and scale. They're the building blocks of your scene. Components on the other hand add behavior to an entity. For example, adding a `<Render/>` component to an entity allows it to render a mesh.
 
@@ -72,23 +74,23 @@ If you’re already familiar with the PlayCanvas API, you’re already off to a 
 
 If you're coming from a React background, you'll find it easy to integrate with existing React projects. Even if you’re new to PlayCanvas, you can pick up the basics in just a few hours.
 
-### Why React?
+## Why React?
 
 React is loved by developers because it makes building user interfaces simple, intuitive, and predictable. With PlayCanvas React, you can now apply the same magic to 3D! Instead of writing complex, imperative code to create and manage 3D scenes, you can describe them declaratively, just like you do with HTML for a webpage. React’s component-based approach also makes it easy to reuse and organize your 3D content, so you can focus on creativity instead of boilerplate.
 
-### What about the Editor and Engine?
+## What about the Editor and Engine?
 
 - The PlayCanvas Engine underpins everything. PlayCanvas React is simply a thin wrapper around the engine with a React friendly syntax. There's no strict rule for using one over the other, but if you're familiar with React and its ecosystem, you'll find PlayCanvas React fits well with your stack.
 
 - The Editor on the other hand is a powerful browser-based tool for building rich 3D content. PlayCanvas React is another way of achieving the same goal. Whilst the Editor provides a full suite of tools for asset management, scene organization, and rapid iteration, PlayCanvas React is more about building 3D content from within your React code. If you enjoy a code-centric workflow or want to integrate 3D content directly into a larger React application, PlayCanvas React may be the perfect fit.
 
-### Open Source FTW
+## Open Source FTW
 
 PlayCanvas React is completely open source, licensed under the [MIT License](https://github.com/playcanvas/react/blob/main/LICENSE). We believe that by sharing our work, collaborating with the community, and encouraging contributions, we aim to build a robust ecosystem.
 
 If you find a bug, have a suggestion, or want to contribute, feel free to [open an issue](https://github.com/playcanvas/react/issues) or submit a pull request. We welcome your feedback and ideas!
 
-### A new step for 3D
+## A new step for 3D
 
 The library is already being used in production! [Snap AI](https://ai.snapchat.com/) from Snap Inc — an app for generating 3D assets from text — is built on PlayCanvas React:
 

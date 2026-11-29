@@ -2,6 +2,7 @@
 authors: will
 slug: new-in-supersplat-webgpu-and-streaming-bring-huge-performance-wins
 title: "New in SuperSplat: WebGPU and Streaming Bring Huge Performance Wins"
+description: "SuperSplat gets a new WebGPU renderer and automatic levels of detail for streamed scenes, so splats load faster and render smoother on every device."
 tags:
   - gaussian-splats
   - supersplat
@@ -26,7 +27,7 @@ The scene below (a stunning scan of Lokwelt Freilassing, a Bavarian railway muse
 Click or tap anywhere in the scene above to walk there! Splat by [Guy Middleton](https://www.linkedin.com/in/guy-middleton-3d/).
 :::
 
-### 🚀 A Turbo-Charged WebGPU Renderer
+## 🚀 A Turbo-Charged WebGPU Renderer
 
 Today marks the release of **[version 2.19.0](https://github.com/playcanvas/engine/releases/tag/v2.19.0)** of the open source [PlayCanvas Engine](https://github.com/playcanvas/engine) — also rolling out now in the **PlayCanvas Editor** — and it's a landmark release for Gaussian splatting. It ships a brand new **compute-based WebGPU renderer** for 3D Gaussian splats.
 
@@ -42,7 +43,7 @@ And on mobile:
 
 WebGPU is now available to roughly **85% of end users** according to [caniuse.com](https://caniuse.com/webgpu), and that number keeps climbing. For everyone else, SuperSplat automatically **falls back to the WebGL 2 renderer** — and because both paths are built to render identically, your scene looks exactly the same either way. No configuration, no compromises.
 
-### 📡 Automatic Streaming for Near-Instant Load Times
+## 📡 Automatic Streaming for Near-Instant Load Times
 
 Big scenes deserve to load fast. SuperSplat now **automatically processes every upload into a streamed format** the moment it lands — no extra steps and no command line. The payoff is near-instant load times and high frame rates, even on older devices.
 
@@ -54,7 +55,7 @@ The Bavarian railway museum scene at the top of this post is a perfect example: 
 
 This pairs perfectly with the new WebGPU renderer: streaming keeps the Gaussian count right-sized for your device, and WebGPU renders what's on screen faster than ever.
 
-### 💚 Free and Open Source
+## 💚 Free and Open Source
 
 SuperSplat, SplatTransform and the PlayCanvas Engine are all **free and open source** under the MIT license. We believe the best tools for 3D on the web should be accessible to everyone.
 
@@ -67,7 +68,7 @@ If you're building a splat-based application, we'd love for you to build it on P
 
 New to Gaussian splatting on PlayCanvas? Our [Gaussian Splatting documentation](https://developer.playcanvas.com/user-manual/gaussian-splatting/) is the best place to get started.
 
-### 👂 We Want to Hear from You
+## 👂 We Want to Hear from You
 
 What do you think of the new features? What would you like to see next? Come and join us on the [PlayCanvas Discord](https://discord.com/invite/T3pnhRTTAY) — it's where the world's best splat creators hang out and we'd love to have you there.
 

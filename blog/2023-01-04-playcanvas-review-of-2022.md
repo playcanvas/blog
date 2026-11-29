@@ -4,6 +4,7 @@ slug: playcanvas-review-of-2022
 title: PlayCanvas Review of 2022
 tags:
   - webgl
+  - year-in-review
 ---
 
 Happy New Year to you all!
@@ -34,7 +35,7 @@ We also wanted to take a deeper dive into the creative process and workflows beh
 
 To do this, we reached out to a selection of developers who have used PlayCanvas to create fantastic content across e-commerce, WebAR, games and the metaverse.
 
-In these [Developer Spotlights](https://blog.playcanvas.com/category/developer-spotlight/), developers share their experience with PlayCanvas, the challenges and solutions they encountered during development, and the unique insights and approaches they brought to their projects.
+In these [Developer Spotlights](/tags/spotlight/), developers share their experience with PlayCanvas, the challenges and solutions they encountered during development, and the unique insights and approaches they brought to their projects.
 
 These interviews provide valuable insights and inspiration for other PlayCanvas users and anyone interested in WebGL-based content creation.
 

@@ -8,11 +8,14 @@ import {fileURLToPath} from 'node:url';
 import {themes as prismThemes} from 'prism-react-renderer';
 import staticAssetPaths from './src/remark/static-asset-paths.mjs';
 
+const title = 'PlayCanvas Blog';
+const description =
+  'News, releases and developer stories from the team behind PlayCanvas: the open-source WebGL and WebGPU engine, the browser-based Editor and SuperSplat.';
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'PlayCanvas Blog',
-  tagline:
-    'News, releases and developer stories from the team behind PlayCanvas: the open-source WebGL and WebGPU engine, the browser-based Editor and SuperSplat.',
+  title,
+  tagline: description,
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
@@ -61,13 +64,23 @@ const config = {
       ({
         docs: false,
         blog: {
-          blogTitle: 'PlayCanvas Blog',
-          blogDescription:
-            'News, releases and developer stories from the team behind PlayCanvas: the open-source WebGL and WebGPU engine, the browser-based Editor and SuperSplat.',
+          blogTitle: title,
+          blogDescription: description,
           blogSidebarCount: 15,
 
           routeBasePath: '/', // Serve the blog at the site's root
           showReadingTime: true,
+          // Without these, feed readers show the title and description as
+          // 'PlayCanvas Blog Blog'.
+          feedOptions: {
+            type: ['rss', 'atom'],
+            title,
+            description,
+          },
+          // Tag labels and descriptions live in blog/tags.yml; a tag that
+          // isn't listed there fails the build rather than drifting.
+          tags: 'tags.yml',
+          onInlineTags: 'throw',
           // Point Markdown images and asset links at the copy static/ already
           // ships, instead of letting webpack emit a duplicate under /assets/.
           beforeDefaultRemarkPlugins: [

@@ -2,6 +2,9 @@
 authors: dave
 slug: featured-games-featured-projects-and-activity-stream
 title: Featured games, featured projects and activity stream
+tags:
+  - showcase
+  - community
 ---
 
 The all new front-page shows an overview of all PlayCanvas activity.

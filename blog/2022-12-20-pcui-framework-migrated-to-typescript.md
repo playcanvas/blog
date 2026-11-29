@@ -19,7 +19,7 @@ One of the biggest changes in this release is the migration of the entire source
 
 [![PCUI API Reference](/img/pcui-api-reference.png)](/img/pcui-api-reference.png)
 
-In addition to the source code migration, we have also released a new [API reference manual](https://playcanvas.github.io/pcui/typedocs/) built with Typedoc. This will make it easier for developers to understand and use the various APIs and components available in PCUI.
+In addition to the source code migration, we have also released a new [API reference manual](https://api.playcanvas.com/pcui/) built with Typedoc. This will make it easier for developers to understand and use the various APIs and components available in PCUI.
 
 TypeScript developers will also be pleased to know that we have improved the TypeScript declarations in this release, making it even easier to use PCUI in a TypeScript project.
 

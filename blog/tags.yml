@@ -1,0 +1,259 @@
+# Every tag used in a post's front matter must be listed here (the build fails
+# on unknown tags). The key is what posts use; the permalink is derived from it,
+# so renaming a key changes the tag page's URL.
+
+ads:
+  label: Ads
+  description: Playable and rich media ads built with PlayCanvas.
+ai:
+  label: AI
+  description: AI-powered workflows and tools for building 3D web experiences with PlayCanvas.
+animation:
+  label: Animation
+  description: Animation in PlayCanvas, including state graphs, blending, layers and masks.
+api:
+  label: API
+  description: APIs for integrating with PlayCanvas and SuperSplat.
+apple:
+  label: Apple
+  description: WebGL and PlayCanvas on Apple platforms, including Safari and iOS.
+ar:
+  label: AR
+  description: Augmented reality on the web with PlayCanvas and WebXR.
+asset-store:
+  label: Asset Store
+  description: The PlayCanvas Asset Store and ready-made assets for your projects.
+cli:
+  label: CLI
+  description: Command-line tools from the PlayCanvas team.
+community:
+  label: Community
+  description: The PlayCanvas community, its forums, its features and the people in it.
+compression:
+  label: Compression
+  description: Mesh, texture and Gaussian splat compression for faster-loading web apps.
+debugging:
+  label: Debugging
+  description: Tools and techniques for debugging PlayCanvas apps.
+demo:
+  label: Demo
+  description: Technical demos built with PlayCanvas.
+developer:
+  label: Developer
+  description: Tools and resources for PlayCanvas developers.
+documentation:
+  label: Documentation
+  description: News about the PlayCanvas developer site, user manual and API reference.
+editor:
+  label: PlayCanvas Editor
+  description: The PlayCanvas Editor, the collaborative browser-based tool for building 3D web apps and games.
+engine:
+  label: PlayCanvas Engine
+  description: The PlayCanvas Engine, the open-source WebGL and WebGPU runtime for 3D on the web.
+esm:
+  label: ESM
+  description: ES modules in PlayCanvas, including ESM scripts.
+event:
+  label: Events
+  description: Conferences, meetups and game jams featuring PlayCanvas.
+examples:
+  label: Examples
+  description: PlayCanvas Engine examples and sample projects.
+facebook:
+  label: Facebook
+  description: PlayCanvas on Facebook, including Instant Games and playable ads.
+flash:
+  label: Flash
+  description: Moving from Flash to HTML5 and WebGL with PlayCanvas.
+game:
+  label: Games
+  description: Games built with PlayCanvas and how they were made.
+gamedev:
+  label: Game Development
+  description: Game development on the web with PlayCanvas.
+gaussian-splats:
+  label: Gaussian Splats
+  description: 3D Gaussian splatting with PlayCanvas and SuperSplat, from capture and compression to rendering on the web.
+gdc:
+  label: GDC
+  description: PlayCanvas at the Game Developers Conference.
+github:
+  label: GitHub
+  description: PlayCanvas and GitHub.
+gltf:
+  label: glTF
+  description: glTF and GLB support in PlayCanvas, including import, viewing and compression.
+graphics:
+  label: Graphics
+  description: Rendering features and graphics techniques in PlayCanvas.
+html5:
+  label: HTML5
+  description: HTML5 game development with PlayCanvas.
+instant-games:
+  label: Instant Games
+  description: Instant Games built with PlayCanvas.
+javascript:
+  label: JavaScript
+  description: JavaScript development with PlayCanvas.
+jekyll:
+  label: Jekyll
+  description: How this blog was built with Jekyll.
+localization:
+  label: Localization
+  description: Localizing PlayCanvas apps for different languages.
+ludum-dare:
+  label: Ludum Dare
+  description: PlayCanvas at the Ludum Dare game jam.
+maintenance:
+  label: Maintenance
+  description: Scheduled maintenance of the PlayCanvas platform.
+mcp:
+  label: MCP
+  description: The Model Context Protocol and AI agents working with PlayCanvas.
+mobile:
+  label: Mobile
+  description: 3D web apps and games on mobile with PlayCanvas.
+modules:
+  label: Modules
+  description: Modular code and packages in PlayCanvas.
+networking:
+  label: Networking
+  description: Multiplayer and networking in PlayCanvas apps.
+news:
+  label: News
+  description: News from the PlayCanvas team.
+oculus:
+  label: Oculus
+  description: PlayCanvas and Oculus virtual reality headsets.
+open-source:
+  label: Open Source
+  description: Open-source projects from PlayCanvas, including the Engine, the Editor frontend, SuperSplat and SOG.
+partnership:
+  label: Partnerships
+  description: PlayCanvas partnerships with other companies.
+pcui:
+  label: PCUI
+  description: PCUI, the open-source UI framework behind the PlayCanvas Editor and SuperSplat.
+performance:
+  label: Performance
+  description: Making PlayCanvas apps faster to load and faster to run.
+physics:
+  label: Physics
+  description: Physics in PlayCanvas, including rigid bodies, joints and collision.
+plans:
+  label: Plans
+  description: PlayCanvas plans and pricing.
+playhack:
+  label: PLAYHACK
+  description: PLAYHACK, the PlayCanvas game jam, with its challenges, tutorials and winners.
+projects:
+  label: Projects
+  description: Managing projects in the PlayCanvas Editor.
+publishing:
+  label: Publishing
+  description: Publishing PlayCanvas apps and Gaussian splats to the web.
+react:
+  label: React
+  description: Building 3D web apps with PlayCanvas and React.
+release-notes:
+  label: Release Notes
+  description: Regular roundups of new features and fixes in PlayCanvas.
+rest-api:
+  label: REST API
+  description: The PlayCanvas REST API.
+scripting:
+  label: Scripting
+  description: Writing scripts for PlayCanvas apps.
+seemore:
+  label: Seemore
+  description: Seemore, the open-source WebGL demo built by PlayCanvas and Arm.
+showcase:
+  label: Showcase
+  description: Apps, games and experiences built with PlayCanvas.
+sketchfab:
+  label: Sketchfab
+  description: Importing models from Sketchfab into PlayCanvas.
+snapchat:
+  label: Snapchat
+  description: Building Snapchat Lenses and games with PlayCanvas.
+sound:
+  label: Sound
+  description: Audio in PlayCanvas apps.
+splat-transform:
+  label: SplatTransform
+  description: SplatTransform, the open-source CLI and library for converting and editing Gaussian splats.
+spotlight:
+  label: Developer Spotlights
+  description: Developers and companies share how they build with PlayCanvas.
+supersplat:
+  label: SuperSplat
+  description: SuperSplat, the free and open-source platform for editing, publishing and sharing Gaussian splats.
+swooop:
+  label: SWOOOP
+  description: SWOOOP, the PlayCanvas flying game.
+tanx:
+  label: TANX
+  description: TANX, the PlayCanvas multiplayer tank game.
+team:
+  label: Team
+  description: The people behind PlayCanvas.
+templates:
+  label: Templates
+  description: Templates and starter kits for PlayCanvas projects.
+textures:
+  label: Textures
+  description: Texture formats and compression in PlayCanvas.
+tools:
+  label: Tools
+  description: Tools from the PlayCanvas team.
+tutorial:
+  label: Tutorials
+  description: Step-by-step guides to building with PlayCanvas.
+typescript:
+  label: TypeScript
+  description: TypeScript in PlayCanvas projects.
+ui:
+  label: UI
+  description: User interfaces in PlayCanvas apps and tools.
+unity:
+  label: Unity
+  description: Moving from Unity to PlayCanvas.
+unreal:
+  label: Unreal
+  description: Moving from Unreal Engine to PlayCanvas.
+version-control:
+  label: Version Control
+  description: Version control in the PlayCanvas Editor.
+viewer:
+  label: Viewer
+  description: PlayCanvas viewers for 3D models and Gaussian splats.
+vr:
+  label: VR
+  description: Virtual reality on the web with PlayCanvas.
+vscode:
+  label: VS Code
+  description: Using Visual Studio Code with PlayCanvas.
+web-lenses:
+  label: Web Lenses
+  description: Snapchat Web Lenses, web games that run inside Snapchat.
+webgl:
+  label: WebGL
+  description: WebGL and PlayCanvas.
+webgpu:
+  label: WebGPU
+  description: WebGPU support in the PlayCanvas Engine, Editor and SuperSplat.
+webvr:
+  label: WebVR
+  description: WebVR, the predecessor to WebXR, with PlayCanvas.
+webxr:
+  label: WebXR
+  description: Building AR and VR experiences for the web with PlayCanvas and WebXR.
+wordpress:
+  label: WordPress
+  description: How this blog moved from WordPress.
+workflow:
+  label: Workflow
+  description: Workflow improvements in the PlayCanvas Editor.
+year-in-review:
+  label: Year in Review
+  description: Looking back at each year at PlayCanvas.
