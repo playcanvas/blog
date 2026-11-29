@@ -10,7 +10,7 @@ tags:
 
 We’re excited to be able to release a new system for creating fantastic and high fidelity animations in PlayCanvas!
 
-<video playsInline autoPlay muted loop controls src='/img/animation-and-graph-2.mp4' width={1200} height={502} aria-label="Anim State Graph" style={{maxWidth: '100%', height: 'auto'}} />
+<video playsInline autoPlay muted loop controls src='/img/animation-and-graph.mp4' width={1200} height={502} aria-label="Anim State Graph" style={{maxWidth: '100%', height: 'auto'}} />
 
 <!-- truncate -->
 
