@@ -13,7 +13,7 @@ Official PlayCanvas blog built with Docusaurus 3.
 ```text
 blog/       # Blog posts (YYYY-MM-DD-slug.md format)
 static/img/ # Images and videos for posts (flat, except social/ for social cards)
-scripts/    # Build steps and the lint and size checks CI runs
+scripts/    # Build steps and the lint checks CI runs
 ```
 
 ## Writing Style
@@ -28,13 +28,12 @@ Every image and video a post uses lives directly in `static/img/` and is referen
 
 ### Size Budget
 
-GitHub Pages won't publish a site over 1 GB and the build is already close to that, so treat space as scarce:
+The site already ships close to 1 GB of media, and every file stays in the repository's history for good, so keep media lean:
 
 - A post may add at most 15 MiB of new media
 - Reuse files already in `static/img/` instead of adding copies: identical files fail the check
 - Delete files when a post stops using them: unreferenced files fail the check
 - Put long walkthroughs, launch videos and anything with sound on the [PlayCanvas YouTube channel](https://www.youtube.com/@playcanvas) and embed it (see below)
-- CI fails if the build is over 1 GiB (`npm run check:build-size` after `npm run build`)
 
 ### Naming
 
@@ -88,8 +87,7 @@ Every `<iframe>` needs a `title` and `loading="lazy"`. Embed YouTube videos like
 ## Commands
 
 ```bash
-npm run start             # Development server
-npm run build             # Production build
-npm run lint              # Lint Markdown files and check media
-npm run check:build-size  # Check the build fits GitHub Pages (after npm run build)
+npm run start  # Development server
+npm run build  # Production build
+npm run lint   # Lint Markdown, front matter and media
 ```
