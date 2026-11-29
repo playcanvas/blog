@@ -25,13 +25,16 @@
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
     "build": "docusaurus build",
+    "check:build-size": "node scripts/check-build-size.mjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
-    "lint": "markdownlint-cli2 \"blog/**/*.md\" README.md"
+    "lint": "npm run lint:md && npm run lint:media",
+    "lint:md": "markdownlint-cli2 \"blog/**/*.md\" README.md",
+    "lint:media": "node scripts/check-media.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "^3.10.2",

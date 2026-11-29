@@ -35,6 +35,9 @@ jobs:
     - name: Build
       run: npm run build
 
+    - name: Check build size
+      run: npm run check:build-size
+
   lint:
     name: Lint
     runs-on: ubuntu-latest
