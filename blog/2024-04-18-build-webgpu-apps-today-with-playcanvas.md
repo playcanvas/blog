@@ -10,12 +10,6 @@ tags:
   - editor
 ---
 
-:::info[Updated December 2026]
-
-WebGPU support in PlayCanvas is no longer in beta, so the 'Beta' label and setup steps in this post are out of date. WebGL 2.0 is still the default. To use WebGPU in an Editor project, turn on **Enable WebGPU** in the project's [Device & API](https://developer.playcanvas.com/user-manual/editor/interface/settings/rendering/#device-and-api) settings. [Supported Browsers](https://developer.playcanvas.com/user-manual/engine/supported-browsers/#webgpu) lists the browsers that can run it.
-
-:::
-
 It's here! 🥳 Today, we're excited to announce that WebGPU support has officially arrived in the PlayCanvas Editor.
 
 ![Editor with WebGPU Scene](/img/editor-webgpu.png)
@@ -42,9 +36,7 @@ In short, WebGPU represents the future for PlayCanvas and you can expect some in
 
 ## Getting Started with WebGPU
 
-WebGPU support in PlayCanvas is still considered 'Beta'. There are still some unimplemented features (for example, the run-time lightmapper is still not supported). Therefore, you have to currently 'opt in' to WebGPU support. To do this, open your Project's Settings in the Inspector and expand the `RENDERING` section. Then update `Graphics Devices` to include `WebGPU (beta)`.
-
-![Editor with WebGPU Scene](/img/editor-settings-webgpu.png)
+WebGPU is opt-in, so you need to turn it on for your project. To do this, open your Project's Settings in the Inspector, expand the `RENDERING` section and check `Enable WebGPU`.
 
 Once we are satisfied WebGPU support has matured enough, it will become the default.
 
